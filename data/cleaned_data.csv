@@ -1,0 +1,1001 @@
+Shipment_ID,Date,Trade_Type,Product,Category,Exporter_Country,Importer_Country,Quantity,Weight_KG,Shipment_Value_USD,Port,Shipping_Mode,Year,Month
+SHP00001,2024-08-16,Import,Seafood,Food & Beverage,Singapore,India,2056,11792.45,273636.9,Mundra Port,Rail,2024,8
+SHP00002,2024-03-06,Import,T-Shirts,Textiles,Germany,India,1955,24892.65,13144.25,Kolkata Port,Rail,2024,3
+SHP00003,2025-03-27,Export,Pharmaceuticals,Pharmaceuticals,India,Singapore,103,1958.9,3133.19,Visakhapatnam Port,Road,2025,3
+SHP00004,2025-07-23,Import,Coffee,Food & Beverage,France,India,2807,7676.63,195443.16,Tuticorin Port,Road,2025,7
+SHP00005,2025-06-25,Import,Seafood,Food & Beverage,Japan,India,4442,14639.45,738120.82,Mundra Port,Road,2025,6
+SHP00006,2026-01-10,Import,Seafood,Food & Beverage,United States,India,425,7054.72,59332.62,Mundra Port,Air,2026,1
+SHP00007,2024-07-25,Export,Tea,Food & Beverage,India,Japan,3038,12862.35,198193.6,Cochin Port,Sea,2024,7
+SHP00008,2024-12-16,Import,Rice,Agriculture,Japan,India,3158,21773.48,526500.59,Kolkata Port,Road,2024,12
+SHP00009,2024-04-24,Import,Cotton Towels,Textiles,France,India,2634,26732.17,36300.66,Tuticorin Port,Air,2024,4
+SHP00010,2026-10-19,Export,Machinery,Industrial Equipment,India,Japan,1220,8258.21,55997.63,Cochin Port,Rail,2026,10
+SHP00011,2026-03-28,Export,Coffee,Food & Beverage,India,United Kingdom,4224,52543.15,576699.44,Mundra Port,Air,2026,3
+SHP00012,2024-11-23,Export,Pharmaceuticals,Pharmaceuticals,India,United States,3202,30944.63,574149.36,Cochin Port,Sea,2024,11
+SHP00013,2024-08-22,Export,Machinery,Industrial Equipment,India,Australia,963,7202.09,29036.45,Chennai Port,Road,2024,8
+SHP00014,2026-10-22,Import,Spices,Agriculture,United States,India,2494,52557.06,230355.8,Kolkata Port,Air,2026,10
+SHP00015,2026-02-04,Import,Spices,Agriculture,France,India,4394,100968.14,477241.73,Kandla Port,Sea,2026,2
+SHP00016,2024-08-17,Export,Tea,Food & Beverage,India,Germany,524,3234.97,53966.52,Mundra Port,Sea,2024,8
+SHP00017,2026-09-22,Import,Spices,Agriculture,France,India,1080,3654.84,93528.28,Nhava Sheva Port,Road,2026,9
+SHP00018,2026-12-16,Export,Coffee,Food & Beverage,India,Saudi Arabia,1697,30344.29,123916.01,Tuticorin Port,Rail,2026,12
+SHP00019,2026-11-25,Export,T-Shirts,Textiles,India,Germany,1890,3379.02,10856.35,Kolkata Port,Air,2026,11
+SHP00020,2024-01-15,Import,Seafood,Food & Beverage,Netherlands,India,532,3126.97,86803.65,Tuticorin Port,Sea,2024,1
+SHP00021,2026-11-18,Import,Tea,Food & Beverage,Netherlands,India,4026,22195.63,102870.38,Kandla Port,Air,2026,11
+SHP00022,2026-08-26,Export,Coffee,Food & Beverage,India,United States,844,13962.1,54914.83,Visakhapatnam Port,Rail,2026,8
+SHP00023,2024-04-20,Import,Cotton Towels,Textiles,China,India,2829,56734.73,60681.73,Kolkata Port,Air,2024,4
+SHP00024,2026-07-07,Import,Electronics,Electronics,United Kingdom,India,2331,27210.17,367501.96,Mundra Port,Rail,2026,7
+SHP00025,2024-07-19,Import,Machinery,Industrial Equipment,Saudi Arabia,India,170,4119.29,28371.86,Kolkata Port,Air,2024,7
+SHP00026,2026-04-12,Export,Leather Bags,Leather Goods,India,Germany,3335,75306.24,104403.53,Chennai Port,Rail,2026,4
+SHP00027,2025-06-27,Export,Tea,Food & Beverage,India,China,4602,76459.51,407863.81,Kolkata Port,Road,2025,6
+SHP00028,2025-03-21,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,4491,7687.46,259677.06,Chennai Port,Rail,2025,3
+SHP00029,2026-10-26,Import,Cotton Towels,Textiles,Saudi Arabia,India,706,15047.19,10022.94,Mundra Port,Air,2026,10
+SHP00030,2026-04-06,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,4792,71612.01,537901.56,Visakhapatnam Port,Road,2026,4
+SHP00031,2025-06-18,Import,Machinery,Industrial Equipment,Canada,India,2623,16051.22,190036.04,Cochin Port,Rail,2025,6
+SHP00032,2025-10-09,Import,Cotton Towels,Textiles,Japan,India,4662,116098.68,70118.38,Kolkata Port,Road,2025,10
+SHP00033,2024-09-28,Export,T-Shirts,Textiles,India,Germany,3077,22362.67,246150.32,Cochin Port,Sea,2024,9
+SHP00034,2025-09-05,Import,Rice,Agriculture,Singapore,India,995,22153.55,133479.42,Nhava Sheva Port,Road,2025,9
+SHP00035,2025-07-31,Import,Seafood,Food & Beverage,Australia,India,1717,29618.13,264106.33,Kandla Port,Road,2025,7
+SHP00036,2024-04-14,Import,Machinery,Industrial Equipment,China,India,2316,2995.4,142140.02,Nhava Sheva Port,Road,2024,4
+SHP00037,2024-11-26,Export,Spices,Agriculture,India,Canada,3553,50134.57,77858.85,Nhava Sheva Port,Sea,2024,11
+SHP00038,2026-01-26,Import,Electronics,Electronics,United Kingdom,India,392,3075.16,63511.33,Chennai Port,Road,2026,1
+SHP00039,2025-03-06,Import,Machinery,Industrial Equipment,United States,India,2947,57604.66,469681.0,Visakhapatnam Port,Air,2025,3
+SHP00040,2025-04-29,Import,Rice,Agriculture,China,India,253,1175.98,42139.36,Visakhapatnam Port,Air,2025,4
+SHP00041,2025-06-30,Import,Seafood,Food & Beverage,United States,India,3183,69484.05,492822.61,Kolkata Port,Air,2025,6
+SHP00042,2026-07-31,Export,Tea,Food & Beverage,India,South Korea,1914,10964.36,228696.03,Visakhapatnam Port,Road,2026,7
+SHP00043,2025-07-24,Import,Tea,Food & Beverage,Australia,India,4223,42703.08,745970.33,Tuticorin Port,Sea,2025,7
+SHP00044,2024-08-24,Export,Rice,Agriculture,India,Malaysia,2224,2554.88,240613.86,Tuticorin Port,Road,2024,8
+SHP00045,2026-06-12,Import,Electronics,Electronics,Malaysia,India,1607,10473.01,205959.2,Chennai Port,Air,2026,6
+SHP00046,2026-01-15,Export,T-Shirts,Textiles,India,Netherlands,2754,43111.82,330708.5,Mundra Port,Road,2026,1
+SHP00047,2026-11-04,Export,Machinery,Industrial Equipment,India,China,2722,27708.68,148693.68,Nhava Sheva Port,Air,2026,11
+SHP00048,2026-05-11,Export,Machinery,Industrial Equipment,India,Canada,1475,22810.54,81964.39,Chennai Port,Road,2026,5
+SHP00049,2025-08-10,Import,Electronics,Electronics,France,India,4801,73192.24,284989.1,Kandla Port,Rail,2025,8
+SHP00050,2025-03-13,Export,Seafood,Food & Beverage,India,United Kingdom,744,5385.0,89403.49,Tuticorin Port,Sea,2025,3
+SHP00051,2025-04-26,Export,Coffee,Food & Beverage,India,France,1681,6479.21,17189.98,Kandla Port,Sea,2025,4
+SHP00052,2026-07-21,Export,Machinery,Industrial Equipment,India,Malaysia,1642,29580.6,115511.69,Visakhapatnam Port,Air,2026,7
+SHP00053,2024-10-29,Import,T-Shirts,Textiles,France,India,3532,19875.48,512604.65,Kandla Port,Sea,2024,10
+SHP00054,2025-05-25,Import,Leather Bags,Leather Goods,United Kingdom,India,3856,64610.86,685769.77,Tuticorin Port,Rail,2025,5
+SHP00055,2026-10-30,Export,Spices,Agriculture,India,Japan,1353,25223.51,117023.74,Cochin Port,Air,2026,10
+SHP00056,2025-07-21,Export,Machinery,Industrial Equipment,India,Germany,2299,25539.22,296596.26,Kolkata Port,Road,2025,7
+SHP00057,2025-11-18,Export,Spices,Agriculture,India,United States,1183,4661.73,83023.27,Nhava Sheva Port,Air,2025,11
+SHP00058,2024-05-11,Export,Electronics,Electronics,India,Australia,4495,52838.38,58809.42,Visakhapatnam Port,Rail,2024,5
+SHP00059,2024-02-10,Export,Leather Bags,Leather Goods,India,UAE,2931,22292.0,209325.05,Visakhapatnam Port,Air,2024,2
+SHP00060,2026-09-26,Import,Tea,Food & Beverage,China,India,4028,3705.02,249055.5,Visakhapatnam Port,Air,2026,9
+SHP00061,2026-08-15,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,270,6126.8,28986.37,Chennai Port,Sea,2026,8
+SHP00062,2026-05-27,Import,Leather Bags,Leather Goods,United Kingdom,India,461,3066.52,27783.91,Kandla Port,Road,2026,5
+SHP00063,2025-11-22,Export,Tea,Food & Beverage,India,France,3503,22616.54,58077.32,Chennai Port,Sea,2025,11
+SHP00064,2025-12-17,Import,Machinery,Industrial Equipment,United States,India,379,7164.99,64820.71,Kolkata Port,Sea,2025,12
+SHP00065,2024-11-08,Import,Rice,Agriculture,Japan,India,987,14002.02,40267.32,Cochin Port,Road,2024,11
+SHP00066,2024-12-09,Import,Rice,Agriculture,Singapore,India,935,13605.54,156464.69,Visakhapatnam Port,Rail,2024,12
+SHP00067,2025-02-10,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,2039,5560.66,284443.76,Mundra Port,Sea,2025,2
+SHP00068,2025-12-12,Export,Machinery,Industrial Equipment,India,Australia,614,7827.17,38521.84,Visakhapatnam Port,Rail,2025,12
+SHP00069,2024-08-04,Export,Automobile Parts,Automotive,India,Netherlands,3816,67700.63,303435.77,Cochin Port,Rail,2024,8
+SHP00070,2026-08-10,Export,Seafood,Food & Beverage,India,Malaysia,2248,18418.21,102729.42,Mundra Port,Road,2026,8
+SHP00071,2026-07-12,Import,Leather Bags,Leather Goods,Malaysia,India,3154,26943.47,283817.6,Tuticorin Port,Air,2026,7
+SHP00072,2026-09-25,Import,Automobile Parts,Automotive,France,India,2166,18715.11,343737.61,Cochin Port,Sea,2026,9
+SHP00073,2026-11-24,Import,T-Shirts,Textiles,Germany,India,3379,41618.23,462765.23,Kandla Port,Rail,2026,11
+SHP00074,2026-07-06,Import,T-Shirts,Textiles,Singapore,India,1865,19077.36,84500.02,Tuticorin Port,Rail,2026,7
+SHP00075,2026-12-23,Export,Electronics,Electronics,India,Canada,4558,38303.72,579359.08,Cochin Port,Road,2026,12
+SHP00076,2025-05-29,Import,T-Shirts,Textiles,Canada,India,1627,13057.63,218396.81,Nhava Sheva Port,Air,2025,5
+SHP00077,2025-03-19,Export,Tea,Food & Beverage,India,Canada,4879,119144.47,465385.18,Cochin Port,Sea,2025,3
+SHP00078,2025-02-01,Export,Coffee,Food & Beverage,India,Australia,1519,11690.58,194473.45,Nhava Sheva Port,Road,2025,2
+SHP00079,2024-04-03,Import,Spices,Agriculture,Singapore,India,1084,17364.78,147420.76,Mundra Port,Sea,2024,4
+SHP00080,2025-08-05,Export,Leather Bags,Leather Goods,India,Japan,2841,13557.87,31663.1,Kandla Port,Sea,2025,8
+SHP00081,2024-05-13,Export,Leather Bags,Leather Goods,India,United States,4776,75509.77,55126.58,Nhava Sheva Port,Road,2024,5
+SHP00082,2024-06-23,Import,T-Shirts,Textiles,Saudi Arabia,India,3459,52703.67,493778.71,Kolkata Port,Rail,2024,6
+SHP00083,2026-07-11,Export,Tea,Food & Beverage,India,South Korea,4871,120570.77,274518.28,Chennai Port,Sea,2026,7
+SHP00084,2025-03-01,Import,Tea,Food & Beverage,Netherlands,India,715,2927.94,23551.25,Mundra Port,Air,2025,3
+SHP00085,2024-01-06,Export,Leather Bags,Leather Goods,India,Canada,4914,58249.72,38377.82,Cochin Port,Road,2024,1
+SHP00086,2026-07-18,Import,Machinery,Industrial Equipment,Germany,India,2217,43759.45,251098.14,Kolkata Port,Rail,2026,7
+SHP00087,2024-08-23,Import,Machinery,Industrial Equipment,United Kingdom,India,2226,46079.21,32746.58,Nhava Sheva Port,Road,2024,8
+SHP00088,2025-08-14,Export,T-Shirts,Textiles,India,Japan,2541,44603.18,431452.58,Kandla Port,Rail,2025,8
+SHP00089,2024-06-13,Import,Electronics,Electronics,Canada,India,2690,40812.94,17764.63,Kolkata Port,Sea,2024,6
+SHP00090,2025-07-05,Import,Rice,Agriculture,Japan,India,4301,70353.33,709927.17,Nhava Sheva Port,Rail,2025,7
+SHP00091,2026-10-04,Import,Leather Bags,Leather Goods,Australia,India,3395,28742.23,411758.38,Nhava Sheva Port,Road,2026,10
+SHP00092,2026-04-23,Export,Tea,Food & Beverage,India,Netherlands,3330,67853.54,332724.26,Kandla Port,Sea,2026,4
+SHP00093,2025-10-06,Export,Automobile Parts,Automotive,India,United States,3361,72764.92,500241.3,Chennai Port,Rail,2025,10
+SHP00094,2026-04-26,Import,Coffee,Food & Beverage,Saudi Arabia,India,3013,47127.3,273374.83,Kandla Port,Sea,2026,4
+SHP00095,2025-02-20,Export,Spices,Agriculture,India,United Kingdom,2409,26656.26,304229.01,Mundra Port,Sea,2025,2
+SHP00096,2025-05-05,Import,Tea,Food & Beverage,Saudi Arabia,India,162,2251.13,3011.78,Mundra Port,Rail,2025,5
+SHP00097,2024-08-28,Import,Leather Bags,Leather Goods,Canada,India,2440,31280.86,123633.9,Kandla Port,Rail,2024,8
+SHP00098,2025-05-14,Export,Spices,Agriculture,India,United Kingdom,3192,15727.42,346935.97,Nhava Sheva Port,Sea,2025,5
+SHP00099,2025-07-19,Export,Automobile Parts,Automotive,India,France,4209,28730.14,10339.9,Cochin Port,Rail,2025,7
+SHP00100,2024-10-31,Export,Spices,Agriculture,India,Japan,2877,24294.86,396425.68,Visakhapatnam Port,Rail,2024,10
+SHP00101,2025-10-21,Import,Seafood,Food & Beverage,Germany,India,4734,45908.8,730789.05,Visakhapatnam Port,Sea,2025,10
+SHP00102,2025-10-13,Export,Seafood,Food & Beverage,India,France,3173,31015.29,381193.47,Nhava Sheva Port,Rail,2025,10
+SHP00103,2024-03-16,Import,Spices,Agriculture,Malaysia,India,2769,60277.16,436410.7,Kandla Port,Sea,2024,3
+SHP00104,2026-12-13,Export,Cotton Towels,Textiles,India,Canada,1230,12751.99,145817.82,Nhava Sheva Port,Sea,2026,12
+SHP00105,2026-08-19,Export,Automobile Parts,Automotive,India,Malaysia,3306,53940.53,507848.62,Visakhapatnam Port,Road,2026,8
+SHP00106,2026-09-26,Import,Pharmaceuticals,Pharmaceuticals,United States,India,1973,31277.56,327370.77,Kolkata Port,Sea,2026,9
+SHP00107,2026-06-07,Import,Machinery,Industrial Equipment,Canada,India,873,9780.42,109589.62,Chennai Port,Sea,2026,6
+SHP00108,2025-10-26,Import,Tea,Food & Beverage,Australia,India,3120,33948.82,141857.49,Visakhapatnam Port,Air,2025,10
+SHP00109,2024-12-14,Import,T-Shirts,Textiles,Malaysia,India,3183,49555.54,142813.9,Nhava Sheva Port,Air,2024,12
+SHP00110,2026-08-02,Export,Leather Bags,Leather Goods,India,Singapore,126,2834.11,10686.7,Cochin Port,Air,2026,8
+SHP00111,2024-05-31,Export,Automobile Parts,Automotive,India,Malaysia,2500,40114.2,193817.48,Cochin Port,Rail,2024,5
+SHP00112,2025-09-10,Import,Electronics,Electronics,South Korea,India,4008,11402.76,280090.44,Tuticorin Port,Road,2025,9
+SHP00113,2025-08-27,Import,Machinery,Industrial Equipment,China,India,2298,921.11,358446.63,Chennai Port,Rail,2025,8
+SHP00114,2025-08-09,Import,Pharmaceuticals,Pharmaceuticals,France,India,2936,16533.53,105236.5,Cochin Port,Air,2025,8
+SHP00115,2024-07-17,Import,Tea,Food & Beverage,France,India,3661,3761.46,245086.74,Nhava Sheva Port,Sea,2024,7
+SHP00116,2025-08-27,Export,Seafood,Food & Beverage,India,China,1488,7707.41,211294.93,Tuticorin Port,Road,2025,8
+SHP00117,2024-12-02,Export,Leather Bags,Leather Goods,India,France,2467,46169.1,153672.67,Mundra Port,Rail,2024,12
+SHP00118,2024-06-03,Import,Coffee,Food & Beverage,South Korea,India,3305,79942.3,479940.87,Tuticorin Port,Sea,2024,6
+SHP00119,2026-03-19,Import,Tea,Food & Beverage,Saudi Arabia,India,1062,12190.37,129312.79,Cochin Port,Rail,2026,3
+SHP00120,2026-01-30,Import,Machinery,Industrial Equipment,Germany,India,3912,3210.23,623548.56,Tuticorin Port,Air,2026,1
+SHP00121,2024-05-09,Export,Seafood,Food & Beverage,India,Singapore,3394,10499.55,34183.46,Chennai Port,Road,2024,5
+SHP00122,2026-10-05,Import,T-Shirts,Textiles,Germany,India,4453,15872.58,368479.47,Visakhapatnam Port,Air,2026,10
+SHP00123,2026-04-29,Import,Leather Bags,Leather Goods,Malaysia,India,3393,79696.53,175736.18,Tuticorin Port,Air,2026,4
+SHP00124,2026-06-27,Export,Coffee,Food & Beverage,India,South Korea,3021,8047.93,374758.33,Tuticorin Port,Sea,2026,6
+SHP00125,2026-03-26,Export,Coffee,Food & Beverage,India,United States,3775,9337.47,150074.5,Chennai Port,Sea,2026,3
+SHP00126,2025-11-14,Import,Rice,Agriculture,France,India,4675,24726.53,699882.91,Kolkata Port,Air,2025,11
+SHP00127,2025-04-22,Export,Rice,Agriculture,India,France,4932,1333.23,763455.3,Nhava Sheva Port,Air,2025,4
+SHP00128,2025-05-28,Import,T-Shirts,Textiles,Netherlands,India,261,905.34,17165.22,Kolkata Port,Road,2025,5
+SHP00129,2024-02-02,Import,Tea,Food & Beverage,UAE,India,1088,20230.93,104059.83,Mundra Port,Rail,2024,2
+SHP00130,2026-07-07,Export,Spices,Agriculture,India,Malaysia,943,10759.38,39074.01,Chennai Port,Road,2026,7
+SHP00131,2026-07-27,Import,Cotton Towels,Textiles,Japan,India,3340,35977.1,70865.47,Kandla Port,Sea,2026,7
+SHP00132,2024-06-14,Export,Pharmaceuticals,Pharmaceuticals,India,United Kingdom,588,1957.78,66519.57,Tuticorin Port,Rail,2024,6
+SHP00133,2026-12-22,Export,Leather Bags,Leather Goods,India,Saudi Arabia,3574,9505.5,453600.42,Kolkata Port,Rail,2026,12
+SHP00134,2026-07-13,Import,Electronics,Electronics,Australia,India,3765,37983.23,496494.41,Tuticorin Port,Rail,2026,7
+SHP00135,2025-10-02,Export,Automobile Parts,Automotive,India,United Kingdom,3935,7338.41,590467.98,Mundra Port,Rail,2025,10
+SHP00136,2024-07-16,Export,Rice,Agriculture,India,Saudi Arabia,541,7976.68,55161.65,Tuticorin Port,Sea,2024,7
+SHP00137,2026-04-21,Export,Machinery,Industrial Equipment,India,France,3514,76354.6,458045.69,Cochin Port,Road,2026,4
+SHP00138,2025-12-21,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,1792,7234.86,157390.84,Mundra Port,Road,2025,12
+SHP00139,2026-01-22,Import,Tea,Food & Beverage,Malaysia,India,1902,38456.71,289936.35,Chennai Port,Road,2026,1
+SHP00140,2024-02-29,Import,Tea,Food & Beverage,Canada,India,2581,59502.71,166428.48,Nhava Sheva Port,Air,2024,2
+SHP00141,2026-03-31,Import,Rice,Agriculture,Canada,India,301,745.15,29024.2,Visakhapatnam Port,Rail,2026,3
+SHP00142,2026-07-18,Export,Rice,Agriculture,India,Australia,2602,47084.7,365000.08,Mundra Port,Sea,2026,7
+SHP00143,2024-11-14,Import,Pharmaceuticals,Pharmaceuticals,UAE,India,718,4988.77,86034.41,Kandla Port,Rail,2024,11
+SHP00144,2026-04-28,Export,Coffee,Food & Beverage,India,France,4247,12837.3,333494.09,Cochin Port,Rail,2026,4
+SHP00145,2026-12-15,Export,Cotton Towels,Textiles,India,Germany,3287,80907.05,38626.16,Kolkata Port,Road,2026,12
+SHP00146,2025-03-08,Import,Tea,Food & Beverage,Singapore,India,2737,8691.65,247793.17,Visakhapatnam Port,Air,2025,3
+SHP00147,2024-09-21,Export,Spices,Agriculture,India,Canada,1935,24393.59,290902.19,Tuticorin Port,Sea,2024,9
+SHP00148,2026-03-24,Import,Electronics,Electronics,UAE,India,3816,87939.07,593218.5,Visakhapatnam Port,Rail,2026,3
+SHP00149,2026-05-05,Export,T-Shirts,Textiles,India,China,220,5315.59,7170.55,Kandla Port,Road,2026,5
+SHP00150,2024-06-29,Export,T-Shirts,Textiles,India,Germany,3619,53575.7,344765.24,Visakhapatnam Port,Road,2024,6
+SHP00151,2025-11-26,Import,Automobile Parts,Automotive,France,India,1427,2988.44,163696.86,Kolkata Port,Road,2025,11
+SHP00152,2025-12-20,Import,Coffee,Food & Beverage,United States,India,1249,8178.47,41070.65,Nhava Sheva Port,Sea,2025,12
+SHP00153,2024-12-28,Export,Leather Bags,Leather Goods,India,France,4668,88901.84,382333.17,Tuticorin Port,Road,2024,12
+SHP00154,2024-11-05,Export,T-Shirts,Textiles,India,Japan,3672,58231.86,527837.82,Chennai Port,Road,2024,11
+SHP00155,2026-11-05,Import,Tea,Food & Beverage,Japan,India,3752,4249.74,253767.62,Cochin Port,Sea,2026,11
+SHP00156,2024-07-03,Export,Leather Bags,Leather Goods,India,Malaysia,4590,109540.08,612893.27,Chennai Port,Rail,2024,7
+SHP00157,2025-01-20,Export,Pharmaceuticals,Pharmaceuticals,India,Japan,4157,16384.21,54097.2,Mundra Port,Road,2025,1
+SHP00158,2024-06-21,Import,Cotton Towels,Textiles,Germany,India,3636,90087.18,346453.36,Nhava Sheva Port,Road,2024,6
+SHP00159,2026-02-02,Export,Electronics,Electronics,India,China,2821,48060.43,31936.72,Tuticorin Port,Sea,2026,2
+SHP00160,2025-11-06,Import,Spices,Agriculture,Netherlands,India,3216,23305.85,420731.88,Nhava Sheva Port,Road,2025,11
+SHP00161,2024-06-15,Import,Automobile Parts,Automotive,Singapore,India,3260,11077.48,417842.2,Mundra Port,Road,2024,6
+SHP00162,2026-02-10,Export,Rice,Agriculture,India,Netherlands,4362,10981.92,529290.21,Tuticorin Port,Sea,2026,2
+SHP00163,2026-01-12,Export,Rice,Agriculture,India,Germany,2849,67527.49,252296.68,Kolkata Port,Air,2026,1
+SHP00164,2024-11-13,Import,Tea,Food & Beverage,South Korea,India,878,11230.24,86113.53,Chennai Port,Road,2024,11
+SHP00165,2024-09-25,Export,Rice,Agriculture,India,United Kingdom,1531,31871.37,213200.03,Nhava Sheva Port,Rail,2024,9
+SHP00166,2024-03-30,Export,Automobile Parts,Automotive,India,Netherlands,1995,48370.37,220818.54,Kandla Port,Air,2024,3
+SHP00167,2026-12-29,Import,Tea,Food & Beverage,France,India,3892,88031.45,142193.75,Kandla Port,Rail,2026,12
+SHP00168,2025-07-31,Export,Spices,Agriculture,India,Saudi Arabia,3479,84064.64,512827.7,Nhava Sheva Port,Road,2025,7
+SHP00169,2024-04-16,Export,Automobile Parts,Automotive,India,Saudi Arabia,890,15880.04,83510.37,Mundra Port,Road,2024,4
+SHP00170,2024-06-20,Import,Tea,Food & Beverage,Japan,India,4255,16399.82,339847.34,Kolkata Port,Rail,2024,6
+SHP00171,2025-12-16,Import,Electronics,Electronics,UAE,India,3297,41706.31,144964.14,Mundra Port,Road,2025,12
+SHP00172,2025-04-04,Import,Automobile Parts,Automotive,United States,India,2796,55434.17,74073.66,Cochin Port,Rail,2025,4
+SHP00173,2024-10-11,Export,Leather Bags,Leather Goods,India,Malaysia,93,2107.87,500.59,Kolkata Port,Air,2024,10
+SHP00174,2026-12-16,Export,T-Shirts,Textiles,India,France,2410,14685.28,57090.5,Kolkata Port,Rail,2026,12
+SHP00175,2026-07-25,Import,T-Shirts,Textiles,South Korea,India,4144,62156.39,20411.24,Kolkata Port,Air,2026,7
+SHP00176,2025-08-19,Export,Cotton Towels,Textiles,India,Malaysia,2940,18128.02,223878.15,Mundra Port,Road,2025,8
+SHP00177,2024-05-18,Import,Electronics,Electronics,South Korea,India,3901,4991.93,276443.88,Tuticorin Port,Road,2024,5
+SHP00178,2024-02-03,Export,T-Shirts,Textiles,India,Australia,2025,37213.3,230505.22,Tuticorin Port,Air,2024,2
+SHP00179,2024-03-31,Export,Spices,Agriculture,India,Australia,1484,30857.58,183828.27,Kandla Port,Air,2024,3
+SHP00180,2024-10-03,Import,Seafood,Food & Beverage,France,India,3799,4244.24,143918.26,Kolkata Port,Sea,2024,10
+SHP00181,2025-10-08,Export,Spices,Agriculture,India,China,4498,53707.53,38316.2,Kolkata Port,Road,2025,10
+SHP00182,2026-01-01,Import,Machinery,Industrial Equipment,Australia,India,2288,7520.61,154456.96,Visakhapatnam Port,Rail,2026,1
+SHP00183,2026-03-02,Export,Rice,Agriculture,India,Japan,4125,38404.59,593660.83,Cochin Port,Sea,2026,3
+SHP00184,2026-05-19,Import,Electronics,Electronics,Malaysia,India,1528,20976.03,90420.37,Mundra Port,Road,2026,5
+SHP00185,2025-08-28,Export,Leather Bags,Leather Goods,India,Malaysia,3540,15338.08,286795.55,Kandla Port,Sea,2025,8
+SHP00186,2025-12-23,Export,Tea,Food & Beverage,India,Netherlands,519,1069.67,59932.68,Tuticorin Port,Air,2025,12
+SHP00187,2024-03-04,Import,Pharmaceuticals,Pharmaceuticals,Netherlands,India,3639,3868.31,50827.87,Tuticorin Port,Road,2024,3
+SHP00188,2026-02-23,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,3735,88634.63,254795.65,Mundra Port,Air,2026,2
+SHP00189,2026-12-20,Export,Electronics,Electronics,India,Australia,2333,14908.73,51778.26,Nhava Sheva Port,Rail,2026,12
+SHP00190,2026-11-26,Export,Spices,Agriculture,India,United States,2194,42605.55,279337.29,Kolkata Port,Road,2026,11
+SHP00191,2026-10-02,Import,T-Shirts,Textiles,United Kingdom,India,656,7485.39,106248.95,Kandla Port,Sea,2026,10
+SHP00192,2025-10-16,Export,Seafood,Food & Beverage,India,United States,4555,62156.85,731792.81,Nhava Sheva Port,Air,2025,10
+SHP00193,2026-01-10,Import,T-Shirts,Textiles,Germany,India,1187,7206.35,106753.92,Tuticorin Port,Road,2026,1
+SHP00194,2026-08-15,Import,Pharmaceuticals,Pharmaceuticals,United States,India,588,4627.8,105797.62,Kandla Port,Rail,2026,8
+SHP00195,2026-04-18,Import,Rice,Agriculture,Australia,India,657,7463.1,80850.03,Tuticorin Port,Air,2026,4
+SHP00196,2025-01-07,Import,Electronics,Electronics,Saudi Arabia,India,503,10471.7,47393.76,Cochin Port,Air,2025,1
+SHP00197,2024-11-27,Export,Seafood,Food & Beverage,India,Germany,2884,68343.83,272145.22,Cochin Port,Sea,2024,11
+SHP00198,2025-05-28,Import,Machinery,Industrial Equipment,Saudi Arabia,India,2298,7593.11,128464.59,Mundra Port,Air,2025,5
+SHP00199,2024-11-11,Import,Machinery,Industrial Equipment,Malaysia,India,2815,59381.7,288042.09,Chennai Port,Sea,2024,11
+SHP00200,2024-04-03,Export,Machinery,Industrial Equipment,India,Germany,4736,49876.48,548146.69,Kandla Port,Road,2024,4
+SHP00201,2025-09-10,Export,Coffee,Food & Beverage,India,France,3376,25577.79,50603.53,Chennai Port,Air,2025,9
+SHP00202,2026-06-19,Export,Leather Bags,Leather Goods,India,Japan,1721,14863.89,47453.18,Tuticorin Port,Road,2026,6
+SHP00203,2026-03-27,Import,Automobile Parts,Automotive,Saudi Arabia,India,4651,13177.96,209431.46,Mundra Port,Road,2026,3
+SHP00204,2026-07-09,Import,Rice,Agriculture,United States,India,464,3432.33,32655.7,Visakhapatnam Port,Air,2026,7
+SHP00205,2024-11-23,Export,Pharmaceuticals,Pharmaceuticals,India,Canada,2611,12814.49,79277.66,Kandla Port,Rail,2024,11
+SHP00206,2025-09-23,Export,Cotton Towels,Textiles,India,United States,3271,41656.26,569383.69,Kolkata Port,Road,2025,9
+SHP00207,2024-04-09,Import,Tea,Food & Beverage,Japan,India,4944,109173.5,585657.77,Kandla Port,Road,2024,4
+SHP00208,2024-01-17,Import,Electronics,Electronics,United Kingdom,India,2216,40424.72,305733.77,Tuticorin Port,Sea,2024,1
+SHP00209,2026-03-31,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,1644,15109.33,87742.09,Visakhapatnam Port,Rail,2026,3
+SHP00210,2025-07-26,Import,Rice,Agriculture,United States,India,3276,30975.62,581975.52,Tuticorin Port,Air,2025,7
+SHP00211,2025-02-11,Export,Spices,Agriculture,India,UAE,421,490.49,54317.15,Kandla Port,Rail,2025,2
+SHP00212,2024-11-01,Import,Automobile Parts,Automotive,Malaysia,India,2659,11247.7,474178.41,Cochin Port,Road,2024,11
+SHP00213,2026-11-04,Export,Seafood,Food & Beverage,India,Malaysia,2505,30003.23,12428.25,Tuticorin Port,Sea,2026,11
+SHP00214,2026-05-03,Export,Seafood,Food & Beverage,India,South Korea,268,4020.9,13202.86,Kolkata Port,Sea,2026,5
+SHP00215,2026-09-10,Import,Spices,Agriculture,Netherlands,India,3164,12228.35,389707.94,Chennai Port,Sea,2026,9
+SHP00216,2025-01-25,Import,Leather Bags,Leather Goods,Australia,India,3480,13765.12,434683.48,Visakhapatnam Port,Rail,2025,1
+SHP00217,2024-05-07,Import,Spices,Agriculture,Germany,India,4644,38365.14,556705.86,Visakhapatnam Port,Road,2024,5
+SHP00218,2024-12-20,Export,Spices,Agriculture,India,Australia,4525,40663.09,630849.17,Cochin Port,Rail,2024,12
+SHP00219,2025-01-28,Import,Tea,Food & Beverage,Saudi Arabia,India,2495,14412.87,437069.34,Cochin Port,Road,2025,1
+SHP00220,2025-02-28,Export,Automobile Parts,Automotive,India,Japan,2907,40988.97,489359.73,Cochin Port,Road,2025,2
+SHP00221,2024-09-06,Export,Electronics,Electronics,India,South Korea,2877,68686.36,417802.6,Cochin Port,Sea,2024,9
+SHP00222,2025-08-12,Import,Automobile Parts,Automotive,Japan,India,2150,40278.09,86192.75,Cochin Port,Road,2025,8
+SHP00223,2024-10-08,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,4857,29793.79,53603.05,Kolkata Port,Air,2024,10
+SHP00224,2024-04-17,Import,Electronics,Electronics,Australia,India,3919,10555.88,545510.53,Chennai Port,Air,2024,4
+SHP00225,2026-04-13,Export,Leather Bags,Leather Goods,India,Netherlands,1683,31887.12,89417.14,Cochin Port,Sea,2026,4
+SHP00226,2024-07-02,Import,Spices,Agriculture,Canada,India,355,8111.07,11772.34,Nhava Sheva Port,Sea,2024,7
+SHP00227,2026-03-24,Export,Rice,Agriculture,India,Canada,2421,53124.56,8835.58,Mundra Port,Road,2026,3
+SHP00228,2025-08-05,Export,Machinery,Industrial Equipment,India,Saudi Arabia,4345,54091.03,734582.08,Kandla Port,Road,2025,8
+SHP00229,2025-01-29,Import,Automobile Parts,Automotive,United Kingdom,India,3809,62000.91,494829.0,Chennai Port,Road,2025,1
+SHP00230,2025-08-27,Import,Rice,Agriculture,Malaysia,India,3371,69811.21,315929.98,Mundra Port,Rail,2025,8
+SHP00231,2024-07-14,Import,Rice,Agriculture,Japan,India,2700,63202.87,8682.56,Visakhapatnam Port,Air,2024,7
+SHP00232,2026-07-03,Export,Automobile Parts,Automotive,India,Singapore,4821,87392.61,19455.44,Tuticorin Port,Air,2026,7
+SHP00233,2024-05-07,Import,Leather Bags,Leather Goods,Singapore,India,1358,13925.38,124187.26,Cochin Port,Sea,2024,5
+SHP00234,2025-08-27,Export,Pharmaceuticals,Pharmaceuticals,India,Germany,1845,44173.99,160729.72,Kandla Port,Road,2025,8
+SHP00235,2026-05-01,Export,Spices,Agriculture,India,France,1839,35114.08,226382.48,Mundra Port,Rail,2026,5
+SHP00236,2026-12-17,Export,T-Shirts,Textiles,India,Malaysia,969,1677.92,96397.64,Kolkata Port,Air,2026,12
+SHP00237,2024-12-02,Export,Spices,Agriculture,India,Japan,1002,17105.46,129870.62,Kandla Port,Sea,2024,12
+SHP00238,2026-11-11,Export,Cotton Towels,Textiles,India,Japan,1130,14609.26,94140.45,Chennai Port,Rail,2026,11
+SHP00239,2025-09-23,Import,Electronics,Electronics,Singapore,India,74,1383.5,7765.52,Chennai Port,Rail,2025,9
+SHP00240,2025-12-06,Import,Spices,Agriculture,UAE,India,615,15163.57,52907.63,Cochin Port,Rail,2025,12
+SHP00241,2025-01-03,Import,Machinery,Industrial Equipment,Canada,India,3493,33136.8,561176.23,Kandla Port,Rail,2025,1
+SHP00242,2026-02-08,Import,Machinery,Industrial Equipment,Netherlands,India,4467,15626.22,692970.23,Mundra Port,Air,2026,2
+SHP00243,2026-03-15,Import,Seafood,Food & Beverage,Germany,India,78,1478.35,13741.36,Kandla Port,Rail,2026,3
+SHP00244,2026-12-25,Export,Coffee,Food & Beverage,India,Germany,3823,33584.14,195223.99,Mundra Port,Sea,2026,12
+SHP00245,2026-05-08,Import,Coffee,Food & Beverage,Germany,India,601,1624.05,4793.92,Chennai Port,Air,2026,5
+SHP00246,2024-03-31,Export,Leather Bags,Leather Goods,India,Germany,4471,24985.18,696331.35,Chennai Port,Air,2024,3
+SHP00247,2026-10-28,Export,Coffee,Food & Beverage,India,South Korea,4769,38670.92,517099.55,Tuticorin Port,Air,2026,10
+SHP00248,2025-09-10,Import,Machinery,Industrial Equipment,Saudi Arabia,India,1860,19448.71,94817.96,Nhava Sheva Port,Rail,2025,9
+SHP00249,2026-10-12,Import,Automobile Parts,Automotive,Netherlands,India,3172,62450.19,186306.57,Visakhapatnam Port,Rail,2026,10
+SHP00250,2024-11-01,Export,Electronics,Electronics,India,United Kingdom,4456,53219.2,682582.05,Cochin Port,Air,2024,11
+SHP00251,2026-08-06,Import,Spices,Agriculture,China,India,3462,48539.7,89556.78,Kolkata Port,Road,2026,8
+SHP00252,2025-02-20,Export,Machinery,Industrial Equipment,India,United States,3734,79194.06,68924.38,Kolkata Port,Sea,2025,2
+SHP00253,2025-07-03,Export,Machinery,Industrial Equipment,India,Malaysia,4989,5890.91,74613.54,Kolkata Port,Rail,2025,7
+SHP00254,2025-03-03,Export,Tea,Food & Beverage,India,UAE,1785,41843.19,309250.9,Mundra Port,Rail,2025,3
+SHP00255,2025-05-11,Import,Electronics,Electronics,Germany,India,4572,37380.91,239502.1,Kandla Port,Road,2025,5
+SHP00256,2025-09-23,Export,Automobile Parts,Automotive,India,Saudi Arabia,4123,48473.7,597428.3,Kandla Port,Road,2025,9
+SHP00257,2025-02-20,Export,Automobile Parts,Automotive,India,China,424,5999.86,17548.0,Nhava Sheva Port,Sea,2025,2
+SHP00258,2025-06-18,Export,Tea,Food & Beverage,India,United Kingdom,1657,13886.75,115346.22,Kolkata Port,Rail,2025,6
+SHP00259,2025-11-22,Export,Leather Bags,Leather Goods,India,Canada,4068,47304.98,538739.31,Tuticorin Port,Air,2025,11
+SHP00260,2024-10-13,Export,Rice,Agriculture,India,Saudi Arabia,531,7005.92,80369.08,Mundra Port,Sea,2024,10
+SHP00261,2024-01-14,Export,Rice,Agriculture,India,South Korea,1945,3667.5,56177.97,Kolkata Port,Rail,2024,1
+SHP00262,2026-02-03,Import,Pharmaceuticals,Pharmaceuticals,Netherlands,India,4008,66333.41,19239.42,Visakhapatnam Port,Sea,2026,2
+SHP00263,2024-02-04,Export,Spices,Agriculture,India,Singapore,190,2404.44,23981.59,Visakhapatnam Port,Air,2024,2
+SHP00264,2024-08-07,Import,Spices,Agriculture,United Kingdom,India,2024,10038.87,193715.35,Tuticorin Port,Road,2024,8
+SHP00265,2026-03-23,Import,Automobile Parts,Automotive,China,India,3810,54147.93,679176.24,Kolkata Port,Road,2026,3
+SHP00266,2024-06-14,Import,T-Shirts,Textiles,China,India,3156,30151.81,273716.43,Chennai Port,Air,2024,6
+SHP00267,2024-06-18,Export,Electronics,Electronics,India,Netherlands,2763,39326.45,427482.89,Mundra Port,Sea,2024,6
+SHP00268,2025-04-15,Import,Seafood,Food & Beverage,Malaysia,India,3945,27311.86,656843.88,Cochin Port,Sea,2025,4
+SHP00269,2025-01-02,Export,Cotton Towels,Textiles,India,Germany,4858,18343.57,719386.98,Visakhapatnam Port,Sea,2025,1
+SHP00270,2025-09-04,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,4692,98059.67,334398.26,Tuticorin Port,Rail,2025,9
+SHP00271,2024-10-13,Import,Spices,Agriculture,Canada,India,2883,4415.81,230068.33,Mundra Port,Road,2024,10
+SHP00272,2026-03-23,Export,Cotton Towels,Textiles,India,Netherlands,2289,44937.63,188151.07,Kolkata Port,Road,2026,3
+SHP00273,2026-02-07,Export,Rice,Agriculture,India,Netherlands,4849,80419.03,83662.48,Cochin Port,Air,2026,2
+SHP00274,2024-05-30,Import,Tea,Food & Beverage,United Kingdom,India,3162,56440.41,363106.24,Visakhapatnam Port,Road,2024,5
+SHP00275,2026-01-08,Import,T-Shirts,Textiles,UAE,India,2575,28915.83,354113.16,Mundra Port,Air,2026,1
+SHP00276,2024-06-27,Import,Electronics,Electronics,Japan,India,4612,64372.23,344202.15,Chennai Port,Sea,2024,6
+SHP00277,2025-12-25,Import,Pharmaceuticals,Pharmaceuticals,Malaysia,India,2707,58525.91,11360.28,Visakhapatnam Port,Rail,2025,12
+SHP00278,2024-06-22,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,1439,24744.81,46294.52,Cochin Port,Road,2024,6
+SHP00279,2025-07-03,Export,Rice,Agriculture,India,United States,1419,15580.58,109200.87,Kandla Port,Sea,2025,7
+SHP00280,2026-01-09,Export,Coffee,Food & Beverage,India,Canada,4111,61362.42,151315.98,Mundra Port,Air,2026,1
+SHP00281,2025-09-15,Import,Electronics,Electronics,Australia,India,3162,63686.15,191801.94,Tuticorin Port,Rail,2025,9
+SHP00282,2024-10-05,Export,Automobile Parts,Automotive,India,Malaysia,1695,20474.65,56984.94,Visakhapatnam Port,Road,2024,10
+SHP00283,2025-08-19,Export,Pharmaceuticals,Pharmaceuticals,India,France,2035,16853.83,105603.12,Visakhapatnam Port,Road,2025,8
+SHP00284,2024-08-21,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,1523,26053.16,152174.58,Kandla Port,Air,2024,8
+SHP00285,2026-06-16,Export,Seafood,Food & Beverage,India,United States,3401,57442.37,91057.98,Cochin Port,Air,2026,6
+SHP00286,2025-06-01,Import,Seafood,Food & Beverage,China,India,3138,6383.74,559645.7,Kandla Port,Rail,2025,6
+SHP00287,2026-12-30,Export,Spices,Agriculture,India,UAE,2995,52713.59,439033.64,Mundra Port,Sea,2026,12
+SHP00288,2025-05-23,Export,Rice,Agriculture,India,Netherlands,412,5837.16,48128.01,Visakhapatnam Port,Road,2025,5
+SHP00289,2026-05-31,Import,Cotton Towels,Textiles,United States,India,2169,12375.5,292684.51,Kolkata Port,Rail,2026,5
+SHP00290,2026-02-05,Export,Leather Bags,Leather Goods,India,France,4871,84379.58,140443.58,Chennai Port,Rail,2026,2
+SHP00291,2024-08-02,Export,Electronics,Electronics,India,United States,1000,20816.68,131966.83,Tuticorin Port,Road,2024,8
+SHP00292,2025-12-03,Export,Coffee,Food & Beverage,India,Saudi Arabia,4006,35404.42,77623.86,Kandla Port,Road,2025,12
+SHP00293,2024-05-17,Export,Cotton Towels,Textiles,India,France,992,754.03,62563.33,Mundra Port,Air,2024,5
+SHP00294,2025-05-14,Import,Spices,Agriculture,United Kingdom,India,2761,38886.63,476566.12,Kolkata Port,Rail,2025,5
+SHP00295,2025-01-12,Import,Machinery,Industrial Equipment,Netherlands,India,3590,35937.49,478385.92,Kolkata Port,Rail,2025,1
+SHP00296,2026-05-29,Export,Cotton Towels,Textiles,India,Canada,1809,9593.95,245868.31,Mundra Port,Sea,2026,5
+SHP00297,2025-01-17,Export,Automobile Parts,Automotive,India,Germany,3798,11493.06,461019.68,Kandla Port,Road,2025,1
+SHP00298,2026-03-06,Export,Pharmaceuticals,Pharmaceuticals,India,United States,2900,25894.76,242147.63,Nhava Sheva Port,Road,2026,3
+SHP00299,2024-06-22,Import,Automobile Parts,Automotive,United States,India,2004,15577.94,69302.18,Nhava Sheva Port,Rail,2024,6
+SHP00300,2026-05-06,Import,Pharmaceuticals,Pharmaceuticals,China,India,3515,16895.52,404644.31,Nhava Sheva Port,Air,2026,5
+SHP00301,2026-09-29,Export,Rice,Agriculture,India,United Kingdom,2627,55380.4,294893.82,Tuticorin Port,Sea,2026,9
+SHP00302,2026-09-19,Import,Coffee,Food & Beverage,South Korea,India,3195,77008.96,293837.66,Kandla Port,Rail,2026,9
+SHP00303,2026-10-04,Export,Seafood,Food & Beverage,India,South Korea,3686,45410.59,61612.86,Chennai Port,Air,2026,10
+SHP00304,2025-08-21,Import,Tea,Food & Beverage,Germany,India,4454,32777.09,627888.2,Kandla Port,Sea,2025,8
+SHP00305,2024-08-21,Export,Spices,Agriculture,India,South Korea,3055,41678.37,417642.79,Kandla Port,Air,2024,8
+SHP00306,2026-05-20,Import,Seafood,Food & Beverage,South Korea,India,2077,15750.27,373605.89,Kandla Port,Road,2026,5
+SHP00307,2025-12-14,Import,Leather Bags,Leather Goods,South Korea,India,1011,19649.46,44662.34,Tuticorin Port,Rail,2025,12
+SHP00308,2024-12-05,Import,Coffee,Food & Beverage,South Korea,India,1745,35205.24,180560.79,Cochin Port,Air,2024,12
+SHP00309,2025-10-24,Export,Tea,Food & Beverage,India,Malaysia,2240,53355.58,209587.54,Mundra Port,Air,2025,10
+SHP00310,2026-04-22,Import,Tea,Food & Beverage,South Korea,India,1089,19161.37,27899.06,Nhava Sheva Port,Road,2026,4
+SHP00311,2025-05-21,Export,Leather Bags,Leather Goods,India,United Kingdom,4780,75923.46,543728.26,Visakhapatnam Port,Rail,2025,5
+SHP00312,2024-06-03,Import,Electronics,Electronics,Saudi Arabia,India,2329,40591.33,368360.44,Kandla Port,Rail,2024,6
+SHP00313,2025-11-01,Import,Seafood,Food & Beverage,United States,India,3805,60667.09,479876.85,Mundra Port,Rail,2025,11
+SHP00314,2025-03-22,Export,Coffee,Food & Beverage,India,Japan,2249,18457.67,118026.55,Nhava Sheva Port,Rail,2025,3
+SHP00315,2025-12-04,Import,Cotton Towels,Textiles,United States,India,3814,2302.81,638612.54,Nhava Sheva Port,Rail,2025,12
+SHP00316,2026-07-23,Import,Electronics,Electronics,Germany,India,1130,24947.31,62977.23,Cochin Port,Sea,2026,7
+SHP00317,2026-01-08,Export,T-Shirts,Textiles,India,Australia,1405,2085.48,159267.37,Kolkata Port,Rail,2026,1
+SHP00318,2024-07-05,Import,Cotton Towels,Textiles,Germany,India,3956,8437.67,425962.1,Kandla Port,Sea,2024,7
+SHP00319,2024-01-17,Export,T-Shirts,Textiles,India,South Korea,3509,61098.6,305390.53,Kolkata Port,Rail,2024,1
+SHP00320,2024-07-01,Import,T-Shirts,Textiles,Australia,India,3061,67490.54,80837.99,Nhava Sheva Port,Air,2024,7
+SHP00321,2024-05-20,Import,Pharmaceuticals,Pharmaceuticals,Netherlands,India,1394,15493.57,182046.5,Nhava Sheva Port,Rail,2024,5
+SHP00322,2026-06-25,Import,T-Shirts,Textiles,United States,India,1196,22557.34,127905.21,Visakhapatnam Port,Road,2026,6
+SHP00323,2026-05-29,Export,Rice,Agriculture,India,Germany,2318,37520.52,107030.71,Cochin Port,Sea,2026,5
+SHP00324,2025-09-09,Import,Spices,Agriculture,Malaysia,India,4224,20606.5,302994.62,Chennai Port,Air,2025,9
+SHP00325,2026-10-10,Export,T-Shirts,Textiles,India,Germany,4142,66373.24,60639.44,Chennai Port,Road,2026,10
+SHP00326,2025-10-10,Import,Electronics,Electronics,South Korea,India,4706,50059.68,467077.12,Nhava Sheva Port,Rail,2025,10
+SHP00327,2024-05-29,Import,Pharmaceuticals,Pharmaceuticals,United States,India,162,1085.76,1472.45,Chennai Port,Rail,2024,5
+SHP00328,2026-11-03,Export,Machinery,Industrial Equipment,India,Canada,4154,79857.86,321504.61,Visakhapatnam Port,Sea,2026,11
+SHP00329,2024-11-08,Export,T-Shirts,Textiles,India,Singapore,697,8977.61,26603.9,Nhava Sheva Port,Road,2024,11
+SHP00330,2026-03-11,Import,Tea,Food & Beverage,Canada,India,3633,66494.68,554654.92,Chennai Port,Air,2026,3
+SHP00331,2024-06-25,Export,T-Shirts,Textiles,India,Japan,500,3935.2,67010.72,Nhava Sheva Port,Sea,2024,6
+SHP00332,2024-01-26,Import,Seafood,Food & Beverage,UAE,India,1392,17415.37,88689.21,Cochin Port,Air,2024,1
+SHP00333,2026-01-31,Import,Seafood,Food & Beverage,France,India,2251,41366.2,51804.73,Chennai Port,Road,2026,1
+SHP00334,2026-05-29,Export,Spices,Agriculture,India,United States,2204,39375.82,230635.37,Mundra Port,Rail,2026,5
+SHP00335,2026-07-21,Export,Cotton Towels,Textiles,India,Japan,4693,20361.32,140795.52,Mundra Port,Sea,2026,7
+SHP00336,2025-04-12,Import,Cotton Towels,Textiles,South Korea,India,150,939.73,12896.11,Visakhapatnam Port,Air,2025,4
+SHP00337,2025-01-01,Import,Spices,Agriculture,France,India,3485,20101.41,160975.1,Tuticorin Port,Road,2025,1
+SHP00338,2024-06-08,Export,T-Shirts,Textiles,India,Saudi Arabia,481,2235.56,69827.81,Chennai Port,Rail,2024,6
+SHP00339,2024-05-21,Export,Tea,Food & Beverage,India,France,2595,21582.78,260668.45,Chennai Port,Road,2024,5
+SHP00340,2025-02-14,Export,Pharmaceuticals,Pharmaceuticals,India,France,2539,47076.83,114711.9,Tuticorin Port,Rail,2025,2
+SHP00341,2025-02-04,Import,Rice,Agriculture,UAE,India,3409,2703.25,335428.71,Chennai Port,Road,2025,2
+SHP00342,2024-01-03,Export,Seafood,Food & Beverage,India,Canada,2569,7136.52,247412.63,Kolkata Port,Rail,2024,1
+SHP00343,2026-10-04,Import,Rice,Agriculture,Canada,India,2342,5871.54,388741.19,Visakhapatnam Port,Road,2026,10
+SHP00344,2026-07-27,Import,Pharmaceuticals,Pharmaceuticals,United States,India,4190,14711.69,619924.72,Mundra Port,Sea,2026,7
+SHP00345,2026-06-09,Import,Coffee,Food & Beverage,Singapore,India,2188,46610.22,365036.0,Visakhapatnam Port,Road,2026,6
+SHP00346,2025-10-13,Export,Tea,Food & Beverage,India,Germany,661,15599.7,17336.65,Mundra Port,Air,2025,10
+SHP00347,2024-08-04,Import,Leather Bags,Leather Goods,Japan,India,2622,26958.12,255368.56,Kolkata Port,Rail,2024,8
+SHP00348,2025-09-23,Export,Tea,Food & Beverage,India,South Korea,1032,2520.6,150416.32,Cochin Port,Sea,2025,9
+SHP00349,2025-03-16,Export,Rice,Agriculture,India,United States,2083,50442.59,151083.14,Chennai Port,Road,2025,3
+SHP00350,2025-06-16,Import,Cotton Towels,Textiles,China,India,3754,52509.65,375105.38,Mundra Port,Rail,2025,6
+SHP00351,2024-07-27,Import,T-Shirts,Textiles,UAE,India,555,11540.24,98177.82,Nhava Sheva Port,Air,2024,7
+SHP00352,2026-03-31,Export,Machinery,Industrial Equipment,India,Netherlands,738,10805.52,35475.72,Mundra Port,Sea,2026,3
+SHP00353,2024-05-12,Import,Machinery,Industrial Equipment,Japan,India,1105,2741.58,168860.61,Tuticorin Port,Sea,2024,5
+SHP00354,2024-03-28,Export,Cotton Towels,Textiles,India,United Kingdom,4751,51986.76,622137.23,Kandla Port,Sea,2024,3
+SHP00355,2026-02-22,Export,Rice,Agriculture,India,Australia,1808,41088.51,92111.73,Kandla Port,Air,2026,2
+SHP00356,2024-03-11,Import,Machinery,Industrial Equipment,Singapore,India,4136,43086.39,413693.4,Chennai Port,Sea,2024,3
+SHP00357,2025-07-26,Export,Rice,Agriculture,India,China,1683,27159.89,242185.78,Kolkata Port,Sea,2025,7
+SHP00358,2026-02-22,Export,Leather Bags,Leather Goods,India,Saudi Arabia,4020,35102.83,412797.31,Tuticorin Port,Rail,2026,2
+SHP00359,2025-07-07,Import,Cotton Towels,Textiles,Australia,India,4941,27826.23,797705.33,Cochin Port,Sea,2025,7
+SHP00360,2026-08-24,Export,Pharmaceuticals,Pharmaceuticals,India,Germany,1357,3641.28,161376.97,Cochin Port,Sea,2026,8
+SHP00361,2025-03-25,Export,Automobile Parts,Automotive,India,South Korea,1473,6727.62,158301.06,Tuticorin Port,Sea,2025,3
+SHP00362,2025-12-21,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,4082,55697.63,135722.85,Chennai Port,Sea,2025,12
+SHP00363,2024-04-25,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,213,2823.51,451.91,Kolkata Port,Air,2024,4
+SHP00364,2025-11-28,Import,Automobile Parts,Automotive,UAE,India,229,884.69,29182.83,Nhava Sheva Port,Sea,2025,11
+SHP00365,2026-12-13,Export,T-Shirts,Textiles,India,Australia,3290,48472.27,203676.89,Tuticorin Port,Air,2026,12
+SHP00366,2024-11-18,Export,Machinery,Industrial Equipment,India,Japan,2649,11974.08,462081.59,Tuticorin Port,Air,2024,11
+SHP00367,2024-12-25,Export,Tea,Food & Beverage,India,Canada,2462,8267.99,324323.96,Visakhapatnam Port,Sea,2024,12
+SHP00368,2025-01-07,Export,Pharmaceuticals,Pharmaceuticals,India,Germany,4682,13025.01,422882.64,Tuticorin Port,Sea,2025,1
+SHP00369,2025-05-02,Export,Automobile Parts,Automotive,India,United Kingdom,776,15967.92,94101.15,Tuticorin Port,Rail,2025,5
+SHP00370,2024-01-24,Export,Coffee,Food & Beverage,India,Germany,605,5379.62,85964.18,Chennai Port,Sea,2024,1
+SHP00371,2026-03-01,Export,Seafood,Food & Beverage,India,China,1412,31257.29,126753.26,Visakhapatnam Port,Road,2026,3
+SHP00372,2026-02-07,Import,Leather Bags,Leather Goods,France,India,4785,78206.26,594845.13,Nhava Sheva Port,Rail,2026,2
+SHP00373,2024-05-30,Import,Tea,Food & Beverage,UAE,India,2660,17758.07,54905.22,Tuticorin Port,Air,2024,5
+SHP00374,2026-02-07,Import,Seafood,Food & Beverage,United States,India,4531,106738.97,797870.09,Tuticorin Port,Rail,2026,2
+SHP00375,2024-03-04,Export,Machinery,Industrial Equipment,India,United Kingdom,3606,14770.8,72206.15,Kolkata Port,Air,2024,3
+SHP00376,2026-04-18,Export,Machinery,Industrial Equipment,India,Singapore,2486,15142.72,26936.08,Kandla Port,Air,2026,4
+SHP00377,2024-04-21,Export,Cotton Towels,Textiles,India,China,767,5756.2,91916.97,Kandla Port,Air,2024,4
+SHP00378,2024-07-17,Import,Coffee,Food & Beverage,United Kingdom,India,2440,59611.72,210561.21,Mundra Port,Road,2024,7
+SHP00379,2026-03-25,Export,Leather Bags,Leather Goods,India,Netherlands,2220,5461.63,219456.84,Nhava Sheva Port,Road,2026,3
+SHP00380,2026-02-20,Export,Rice,Agriculture,India,Japan,415,2792.84,35183.83,Kolkata Port,Road,2026,2
+SHP00381,2024-05-06,Import,Seafood,Food & Beverage,Netherlands,India,842,1958.11,53210.08,Visakhapatnam Port,Air,2024,5
+SHP00382,2024-05-04,Export,Spices,Agriculture,India,China,4436,76473.47,748230.48,Kolkata Port,Rail,2024,5
+SHP00383,2025-09-04,Import,Electronics,Electronics,South Korea,India,334,4225.81,54201.85,Nhava Sheva Port,Sea,2025,9
+SHP00384,2026-07-08,Import,Rice,Agriculture,Germany,India,1628,5420.28,125943.27,Visakhapatnam Port,Air,2026,7
+SHP00385,2024-10-29,Export,Automobile Parts,Automotive,India,Canada,598,1410.25,60417.63,Tuticorin Port,Road,2024,10
+SHP00386,2026-11-30,Export,Cotton Towels,Textiles,India,France,4863,63994.83,372932.3,Visakhapatnam Port,Air,2026,11
+SHP00387,2024-10-30,Import,T-Shirts,Textiles,Malaysia,India,877,17265.05,137172.09,Tuticorin Port,Rail,2024,10
+SHP00388,2025-06-24,Export,Machinery,Industrial Equipment,India,Japan,4736,72471.51,41055.86,Cochin Port,Rail,2025,6
+SHP00389,2024-10-21,Export,Cotton Towels,Textiles,India,China,2765,47902.91,29789.54,Kandla Port,Road,2024,10
+SHP00390,2026-02-01,Import,Automobile Parts,Automotive,South Korea,India,2532,20032.03,384931.58,Mundra Port,Air,2026,2
+SHP00391,2024-10-02,Export,Seafood,Food & Beverage,India,Japan,2678,18428.97,204024.89,Mundra Port,Air,2024,10
+SHP00392,2026-06-23,Import,Electronics,Electronics,Canada,India,4018,76484.37,628253.02,Chennai Port,Air,2026,6
+SHP00393,2024-05-14,Export,Seafood,Food & Beverage,India,Saudi Arabia,3354,11954.04,514941.53,Chennai Port,Air,2024,5
+SHP00394,2025-01-29,Import,Cotton Towels,Textiles,Germany,India,320,3686.38,52931.05,Kolkata Port,Road,2025,1
+SHP00395,2026-01-24,Export,Spices,Agriculture,India,China,1064,18187.08,47949.14,Kandla Port,Rail,2026,1
+SHP00396,2024-12-29,Export,Pharmaceuticals,Pharmaceuticals,India,Saudi Arabia,2915,25469.45,440463.41,Cochin Port,Sea,2024,12
+SHP00397,2025-08-06,Import,Electronics,Electronics,UAE,India,1384,29582.68,194880.71,Kolkata Port,Air,2025,8
+SHP00398,2025-04-06,Import,Tea,Food & Beverage,Netherlands,India,3404,44011.59,530697.65,Chennai Port,Rail,2025,4
+SHP00399,2024-09-27,Import,Pharmaceuticals,Pharmaceuticals,France,India,119,684.19,13123.94,Cochin Port,Road,2024,9
+SHP00400,2026-05-17,Export,Automobile Parts,Automotive,India,Japan,2114,11862.89,117922.78,Visakhapatnam Port,Sea,2026,5
+SHP00401,2024-01-16,Export,Spices,Agriculture,India,Netherlands,4914,75206.03,270902.5,Mundra Port,Rail,2024,1
+SHP00402,2024-05-10,Export,Tea,Food & Beverage,India,Netherlands,2713,58505.82,131537.5,Cochin Port,Air,2024,5
+SHP00403,2024-11-03,Import,Cotton Towels,Textiles,France,India,4965,50750.45,292370.29,Nhava Sheva Port,Sea,2024,11
+SHP00404,2026-10-15,Export,Tea,Food & Beverage,India,China,3364,33065.49,27876.74,Kolkata Port,Road,2026,10
+SHP00405,2025-03-31,Export,Machinery,Industrial Equipment,India,Australia,4205,32146.52,135643.32,Nhava Sheva Port,Road,2025,3
+SHP00406,2024-07-18,Export,Rice,Agriculture,India,Canada,2168,39424.27,220068.55,Nhava Sheva Port,Road,2024,7
+SHP00407,2024-07-01,Import,Automobile Parts,Automotive,Germany,India,2565,27260.1,410036.16,Tuticorin Port,Road,2024,7
+SHP00408,2025-08-25,Export,T-Shirts,Textiles,India,Japan,489,10604.73,51773.5,Mundra Port,Rail,2025,8
+SHP00409,2025-02-02,Import,Machinery,Industrial Equipment,China,India,4390,33360.59,51025.11,Nhava Sheva Port,Air,2025,2
+SHP00410,2025-02-14,Export,Electronics,Electronics,India,Malaysia,3798,14249.94,590612.25,Nhava Sheva Port,Sea,2025,2
+SHP00411,2026-09-25,Export,Machinery,Industrial Equipment,India,United Kingdom,2617,41703.4,7429.67,Cochin Port,Air,2026,9
+SHP00412,2024-12-11,Import,Leather Bags,Leather Goods,France,India,771,2628.55,61063.69,Visakhapatnam Port,Rail,2024,12
+SHP00413,2026-05-28,Export,Electronics,Electronics,India,UAE,359,4824.17,47408.58,Chennai Port,Road,2026,5
+SHP00414,2026-12-23,Import,Cotton Towels,Textiles,Netherlands,India,83,1306.57,3842.11,Tuticorin Port,Road,2026,12
+SHP00415,2024-09-21,Import,Electronics,Electronics,Saudi Arabia,India,4872,37960.94,66361.95,Chennai Port,Road,2024,9
+SHP00416,2025-08-18,Export,Seafood,Food & Beverage,India,Saudi Arabia,4935,65132.71,390814.55,Nhava Sheva Port,Road,2025,8
+SHP00417,2026-09-30,Export,Coffee,Food & Beverage,India,United Kingdom,3354,2261.58,140630.55,Nhava Sheva Port,Air,2026,9
+SHP00418,2024-02-14,Import,T-Shirts,Textiles,Australia,India,356,3383.7,41287.87,Chennai Port,Sea,2024,2
+SHP00419,2024-08-09,Import,Cotton Towels,Textiles,Canada,India,998,10514.96,69545.8,Cochin Port,Rail,2024,8
+SHP00420,2024-11-09,Import,Seafood,Food & Beverage,Netherlands,India,126,966.13,15091.81,Cochin Port,Air,2024,11
+SHP00421,2026-05-07,Import,Spices,Agriculture,Canada,India,1014,7312.08,143670.91,Kandla Port,Air,2026,5
+SHP00422,2025-02-13,Export,Spices,Agriculture,India,Germany,2982,52618.08,162735.24,Chennai Port,Rail,2025,2
+SHP00423,2025-03-01,Export,Automobile Parts,Automotive,India,Germany,72,37.17,1284.66,Mundra Port,Rail,2025,3
+SHP00424,2024-11-01,Import,Spices,Agriculture,United States,India,879,19899.27,102572.22,Kandla Port,Road,2024,11
+SHP00425,2025-06-24,Export,Cotton Towels,Textiles,India,United States,1481,32402.33,227630.09,Tuticorin Port,Road,2025,6
+SHP00426,2026-05-22,Import,T-Shirts,Textiles,South Korea,India,425,186.95,11319.54,Nhava Sheva Port,Road,2026,5
+SHP00427,2026-01-02,Export,Pharmaceuticals,Pharmaceuticals,India,Singapore,811,7656.67,51096.77,Mundra Port,Rail,2026,1
+SHP00428,2026-03-30,Export,Tea,Food & Beverage,India,South Korea,3209,55546.44,279592.51,Visakhapatnam Port,Air,2026,3
+SHP00429,2024-08-19,Import,Seafood,Food & Beverage,Canada,India,530,13007.75,80715.96,Mundra Port,Rail,2024,8
+SHP00430,2026-09-15,Export,Rice,Agriculture,India,Malaysia,3160,61693.55,350196.88,Nhava Sheva Port,Rail,2026,9
+SHP00431,2026-09-26,Import,Electronics,Electronics,Japan,India,426,754.33,50517.34,Chennai Port,Air,2026,9
+SHP00432,2025-11-23,Import,Electronics,Electronics,Netherlands,India,2086,25348.77,250613.07,Visakhapatnam Port,Air,2025,11
+SHP00433,2024-04-21,Import,Machinery,Industrial Equipment,United Kingdom,India,4191,89064.49,643876.18,Nhava Sheva Port,Sea,2024,4
+SHP00434,2026-10-03,Export,Coffee,Food & Beverage,India,Australia,2328,3372.57,96942.02,Visakhapatnam Port,Rail,2026,10
+SHP00435,2025-04-26,Import,Leather Bags,Leather Goods,Japan,India,4744,53668.14,732819.35,Kandla Port,Road,2025,4
+SHP00436,2024-08-31,Export,Seafood,Food & Beverage,India,Netherlands,195,535.38,14702.27,Chennai Port,Sea,2024,8
+SHP00437,2025-09-15,Import,Machinery,Industrial Equipment,Netherlands,India,3787,90012.47,252498.08,Chennai Port,Air,2025,9
+SHP00438,2026-07-19,Export,Spices,Agriculture,India,France,4964,59238.96,590595.69,Kandla Port,Sea,2026,7
+SHP00439,2024-07-18,Import,Cotton Towels,Textiles,Australia,India,2959,61491.34,513887.15,Cochin Port,Road,2024,7
+SHP00440,2024-08-05,Import,Rice,Agriculture,Japan,India,1200,24697.92,161000.33,Visakhapatnam Port,Sea,2024,8
+SHP00441,2025-06-04,Import,Coffee,Food & Beverage,United States,India,3268,18126.35,486182.44,Kolkata Port,Road,2025,6
+SHP00442,2024-08-08,Export,Cotton Towels,Textiles,India,Netherlands,4873,15865.69,783248.38,Kandla Port,Air,2024,8
+SHP00443,2026-10-18,Import,Spices,Agriculture,Canada,India,447,6222.25,35330.99,Kandla Port,Air,2026,10
+SHP00444,2024-12-21,Import,T-Shirts,Textiles,China,India,4969,75691.72,294603.01,Visakhapatnam Port,Rail,2024,12
+SHP00445,2025-05-23,Export,Electronics,Electronics,India,Australia,2459,28107.78,63295.12,Visakhapatnam Port,Road,2025,5
+SHP00446,2025-10-04,Import,Coffee,Food & Beverage,Germany,India,2430,41863.94,403312.29,Nhava Sheva Port,Air,2025,10
+SHP00447,2026-10-28,Export,Seafood,Food & Beverage,India,United States,2935,41514.25,310345.48,Visakhapatnam Port,Road,2026,10
+SHP00448,2026-05-15,Import,Spices,Agriculture,United States,India,257,2478.92,2941.51,Chennai Port,Air,2026,5
+SHP00449,2025-06-30,Import,Tea,Food & Beverage,Netherlands,India,2102,8053.65,27413.95,Cochin Port,Air,2025,6
+SHP00450,2024-03-07,Export,Leather Bags,Leather Goods,India,United States,4652,100706.82,624063.32,Visakhapatnam Port,Air,2024,3
+SHP00451,2026-11-12,Export,Seafood,Food & Beverage,India,Netherlands,434,10058.74,30807.37,Tuticorin Port,Sea,2026,11
+SHP00452,2024-01-27,Export,Coffee,Food & Beverage,India,Malaysia,3679,76462.83,604255.79,Tuticorin Port,Air,2024,1
+SHP00453,2025-01-31,Export,Leather Bags,Leather Goods,India,United Kingdom,660,3192.43,21737.45,Mundra Port,Rail,2025,1
+SHP00454,2024-03-24,Export,Tea,Food & Beverage,India,Saudi Arabia,2214,7584.39,234572.23,Cochin Port,Sea,2024,3
+SHP00455,2025-11-07,Export,Seafood,Food & Beverage,India,United Kingdom,377,1512.47,22404.41,Chennai Port,Road,2025,11
+SHP00456,2026-10-01,Export,T-Shirts,Textiles,India,France,2653,35098.65,457228.14,Mundra Port,Air,2026,10
+SHP00457,2026-05-01,Export,T-Shirts,Textiles,India,Australia,1862,41165.54,223576.93,Tuticorin Port,Road,2026,5
+SHP00458,2025-08-24,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,3940,98170.82,585549.15,Chennai Port,Sea,2025,8
+SHP00459,2025-12-09,Export,Coffee,Food & Beverage,India,Netherlands,2047,49088.37,252792.51,Tuticorin Port,Rail,2025,12
+SHP00460,2024-08-20,Export,Tea,Food & Beverage,India,Saudi Arabia,2366,1922.85,222409.85,Tuticorin Port,Rail,2024,8
+SHP00461,2026-09-23,Import,Tea,Food & Beverage,Netherlands,India,1627,13249.89,27101.74,Mundra Port,Air,2026,9
+SHP00462,2026-12-28,Import,Machinery,Industrial Equipment,United States,India,1776,29879.98,248103.01,Visakhapatnam Port,Sea,2026,12
+SHP00463,2025-02-25,Export,Machinery,Industrial Equipment,India,South Korea,640,11982.65,18795.72,Kandla Port,Road,2025,2
+SHP00464,2024-03-18,Import,T-Shirts,Textiles,UAE,India,1508,30003.96,152819.19,Kolkata Port,Road,2024,3
+SHP00465,2026-04-14,Export,Leather Bags,Leather Goods,India,Netherlands,3363,36787.93,16837.17,Mundra Port,Sea,2026,4
+SHP00466,2024-05-09,Import,Seafood,Food & Beverage,South Korea,India,644,5841.7,58929.21,Cochin Port,Road,2024,5
+SHP00467,2024-06-26,Export,Leather Bags,Leather Goods,India,China,3286,67654.25,24598.37,Nhava Sheva Port,Air,2024,6
+SHP00468,2024-10-06,Export,Spices,Agriculture,India,Singapore,1230,9337.92,196654.99,Tuticorin Port,Sea,2024,10
+SHP00469,2024-10-16,Import,Cotton Towels,Textiles,UAE,India,4741,71100.97,462783.54,Mundra Port,Road,2024,10
+SHP00470,2025-03-06,Export,Coffee,Food & Beverage,India,China,4248,15857.3,147620.99,Cochin Port,Air,2025,3
+SHP00471,2024-08-22,Import,Machinery,Industrial Equipment,France,India,4697,100214.38,721210.33,Kandla Port,Sea,2024,8
+SHP00472,2025-08-18,Import,Tea,Food & Beverage,United States,India,1667,30330.42,147896.06,Tuticorin Port,Road,2025,8
+SHP00473,2024-09-19,Import,T-Shirts,Textiles,Singapore,India,621,13986.75,36369.42,Kandla Port,Road,2024,9
+SHP00474,2025-09-18,Import,Pharmaceuticals,Pharmaceuticals,Malaysia,India,3035,61400.95,523966.31,Nhava Sheva Port,Sea,2025,9
+SHP00475,2025-10-03,Import,Coffee,Food & Beverage,Canada,India,3622,25577.33,239010.38,Tuticorin Port,Rail,2025,10
+SHP00476,2026-08-05,Export,Automobile Parts,Automotive,India,France,2552,31330.62,54541.88,Mundra Port,Road,2026,8
+SHP00477,2024-10-13,Import,Tea,Food & Beverage,Canada,India,676,12330.34,108697.23,Chennai Port,Rail,2024,10
+SHP00478,2025-03-11,Import,Spices,Agriculture,Singapore,India,4502,100713.57,441477.5,Nhava Sheva Port,Road,2025,3
+SHP00479,2026-03-14,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,2433,8564.78,221889.42,Mundra Port,Rail,2026,3
+SHP00480,2026-01-15,Import,Machinery,Industrial Equipment,Germany,India,1408,26722.02,37996.26,Nhava Sheva Port,Air,2026,1
+SHP00481,2024-10-26,Export,Automobile Parts,Automotive,India,UAE,1842,35153.68,79669.23,Cochin Port,Road,2024,10
+SHP00482,2025-04-24,Import,Machinery,Industrial Equipment,Germany,India,4292,97478.22,284571.37,Kandla Port,Rail,2025,4
+SHP00483,2024-04-05,Import,Machinery,Industrial Equipment,Australia,India,895,15799.13,84849.92,Cochin Port,Road,2024,4
+SHP00484,2024-12-22,Export,Machinery,Industrial Equipment,India,China,3042,44943.83,492452.16,Mundra Port,Road,2024,12
+SHP00485,2026-02-09,Import,Spices,Agriculture,China,India,2940,60174.37,186442.32,Kandla Port,Sea,2026,2
+SHP00486,2026-10-24,Import,Leather Bags,Leather Goods,United Kingdom,India,1934,4084.2,225386.25,Kolkata Port,Air,2026,10
+SHP00487,2025-01-17,Import,Automobile Parts,Automotive,Malaysia,India,1019,16910.83,77241.46,Tuticorin Port,Sea,2025,1
+SHP00488,2026-09-13,Export,Leather Bags,Leather Goods,India,Germany,4889,20528.46,735007.22,Chennai Port,Air,2026,9
+SHP00489,2024-03-29,Import,Pharmaceuticals,Pharmaceuticals,Malaysia,India,1369,4847.84,127659.83,Nhava Sheva Port,Sea,2024,3
+SHP00490,2024-12-06,Export,Rice,Agriculture,India,Saudi Arabia,3371,50780.97,344926.24,Chennai Port,Road,2024,12
+SHP00491,2024-06-24,Import,Leather Bags,Leather Goods,Malaysia,India,3911,84904.29,126563.43,Visakhapatnam Port,Air,2024,6
+SHP00492,2025-01-07,Export,Rice,Agriculture,India,Canada,2857,65923.36,309078.66,Mundra Port,Air,2025,1
+SHP00493,2026-02-13,Export,Rice,Agriculture,India,United States,185,965.38,28676.35,Visakhapatnam Port,Air,2026,2
+SHP00494,2024-07-16,Import,Leather Bags,Leather Goods,Malaysia,India,4963,5797.31,702406.17,Mundra Port,Sea,2024,7
+SHP00495,2026-09-14,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,59,1324.24,8255.69,Visakhapatnam Port,Rail,2026,9
+SHP00496,2026-01-28,Import,Seafood,Food & Beverage,Saudi Arabia,India,3564,20996.45,516100.83,Visakhapatnam Port,Road,2026,1
+SHP00497,2024-07-19,Export,Rice,Agriculture,India,Singapore,3958,75967.08,649092.98,Mundra Port,Road,2024,7
+SHP00498,2026-04-16,Export,Coffee,Food & Beverage,India,UAE,108,1569.68,2481.14,Chennai Port,Rail,2026,4
+SHP00499,2025-02-24,Export,Electronics,Electronics,India,Australia,923,3727.54,108896.02,Cochin Port,Road,2025,2
+SHP00500,2026-05-17,Export,Pharmaceuticals,Pharmaceuticals,India,Singapore,3305,62541.52,249707.99,Kandla Port,Air,2026,5
+SHP00501,2026-01-28,Export,Tea,Food & Beverage,India,Singapore,4782,41794.85,610078.19,Nhava Sheva Port,Sea,2026,1
+SHP00502,2025-04-15,Export,Seafood,Food & Beverage,India,United Kingdom,871,4806.67,63844.16,Tuticorin Port,Sea,2025,4
+SHP00503,2024-11-25,Export,Machinery,Industrial Equipment,India,UAE,796,16410.92,68421.79,Visakhapatnam Port,Sea,2024,11
+SHP00504,2024-05-11,Export,Coffee,Food & Beverage,India,Australia,705,10789.26,92326.84,Visakhapatnam Port,Road,2024,5
+SHP00505,2024-04-27,Import,Machinery,Industrial Equipment,Japan,India,3646,1697.64,559300.19,Cochin Port,Air,2024,4
+SHP00506,2024-03-09,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,345,3146.94,40914.72,Nhava Sheva Port,Sea,2024,3
+SHP00507,2025-07-19,Export,Automobile Parts,Automotive,India,Netherlands,3287,33708.79,123772.8,Chennai Port,Sea,2025,7
+SHP00508,2024-07-03,Export,Seafood,Food & Beverage,India,South Korea,4630,105990.99,296139.22,Cochin Port,Air,2024,7
+SHP00509,2025-02-02,Export,Electronics,Electronics,India,Malaysia,88,587.44,6553.36,Mundra Port,Sea,2025,2
+SHP00510,2026-10-27,Export,Automobile Parts,Automotive,India,United States,4254,101782.87,671911.31,Cochin Port,Rail,2026,10
+SHP00511,2026-02-11,Export,Coffee,Food & Beverage,India,France,2832,68077.66,236967.66,Kandla Port,Sea,2026,2
+SHP00512,2026-09-14,Import,Tea,Food & Beverage,United States,India,3184,50672.76,569831.72,Kolkata Port,Road,2026,9
+SHP00513,2026-04-24,Export,Spices,Agriculture,India,Saudi Arabia,129,2267.86,6305.04,Cochin Port,Sea,2026,4
+SHP00514,2026-03-28,Export,T-Shirts,Textiles,India,Saudi Arabia,1512,18172.09,98173.78,Cochin Port,Air,2026,3
+SHP00515,2025-01-24,Export,Seafood,Food & Beverage,India,Germany,1973,36379.44,310447.93,Kolkata Port,Air,2025,1
+SHP00516,2025-02-19,Import,Pharmaceuticals,Pharmaceuticals,Australia,India,1327,25899.95,30970.02,Mundra Port,Rail,2025,2
+SHP00517,2024-01-14,Import,Leather Bags,Leather Goods,Australia,India,2633,32675.64,467079.24,Cochin Port,Rail,2024,1
+SHP00518,2025-01-09,Export,Electronics,Electronics,India,Germany,4774,16138.5,456303.26,Visakhapatnam Port,Rail,2025,1
+SHP00519,2024-03-07,Export,Electronics,Electronics,India,South Korea,1481,17088.46,34693.22,Kandla Port,Road,2024,3
+SHP00520,2024-01-18,Import,Machinery,Industrial Equipment,Germany,India,3158,46135.23,189251.5,Cochin Port,Air,2024,1
+SHP00521,2025-06-22,Import,Tea,Food & Beverage,Japan,India,2860,26526.27,259633.84,Kolkata Port,Rail,2025,6
+SHP00522,2026-02-01,Export,Electronics,Electronics,India,Singapore,3742,17442.41,94832.65,Kolkata Port,Sea,2026,2
+SHP00523,2025-07-06,Import,Spices,Agriculture,China,India,3170,16047.71,457769.14,Nhava Sheva Port,Rail,2025,7
+SHP00524,2024-01-20,Import,Electronics,Electronics,Japan,India,1151,28648.31,176323.31,Tuticorin Port,Rail,2024,1
+SHP00525,2025-09-06,Export,Spices,Agriculture,India,South Korea,4701,6502.38,92221.93,Nhava Sheva Port,Sea,2025,9
+SHP00526,2025-03-17,Export,Leather Bags,Leather Goods,India,South Korea,838,9516.66,51594.71,Tuticorin Port,Road,2025,3
+SHP00527,2025-06-11,Export,Cotton Towels,Textiles,India,China,1043,9290.05,128253.83,Kolkata Port,Air,2025,6
+SHP00528,2025-08-05,Export,Automobile Parts,Automotive,India,Netherlands,4231,51998.33,563153.11,Mundra Port,Rail,2025,8
+SHP00529,2025-08-09,Export,Machinery,Industrial Equipment,India,United Kingdom,1422,22874.86,237879.08,Visakhapatnam Port,Rail,2025,8
+SHP00530,2024-05-26,Import,Rice,Agriculture,Australia,India,1919,15302.79,226895.52,Cochin Port,Rail,2024,5
+SHP00531,2025-07-09,Export,Automobile Parts,Automotive,India,Canada,4858,63733.1,399091.41,Nhava Sheva Port,Air,2025,7
+SHP00532,2024-02-17,Import,Seafood,Food & Beverage,Germany,India,2111,49656.73,267514.48,Mundra Port,Air,2024,2
+SHP00533,2024-12-07,Export,T-Shirts,Textiles,India,United States,572,13403.38,49321.89,Chennai Port,Sea,2024,12
+SHP00534,2026-03-24,Import,T-Shirts,Textiles,Singapore,India,1322,3028.6,221861.93,Visakhapatnam Port,Road,2026,3
+SHP00535,2025-04-14,Import,Seafood,Food & Beverage,Singapore,India,3680,57911.13,93351.76,Nhava Sheva Port,Sea,2025,4
+SHP00536,2024-03-12,Export,Automobile Parts,Automotive,India,South Korea,3950,46556.27,620228.58,Cochin Port,Rail,2024,3
+SHP00537,2024-10-03,Import,Pharmaceuticals,Pharmaceuticals,Malaysia,India,3790,60071.42,436537.89,Visakhapatnam Port,Road,2024,10
+SHP00538,2025-12-12,Export,Spices,Agriculture,India,Germany,783,8736.82,52546.68,Cochin Port,Air,2025,12
+SHP00539,2025-09-13,Import,Cotton Towels,Textiles,Saudi Arabia,India,1166,10177.25,99713.1,Chennai Port,Rail,2025,9
+SHP00540,2026-09-04,Export,Cotton Towels,Textiles,India,France,3576,71482.55,387161.6,Chennai Port,Road,2026,9
+SHP00541,2025-01-21,Export,Spices,Agriculture,India,China,3283,21002.74,424357.17,Visakhapatnam Port,Rail,2025,1
+SHP00542,2025-03-27,Export,T-Shirts,Textiles,India,China,2012,26180.0,290518.14,Cochin Port,Road,2025,3
+SHP00543,2026-12-25,Export,Electronics,Electronics,India,Germany,610,2881.46,32664.26,Kandla Port,Rail,2026,12
+SHP00544,2025-07-11,Export,Coffee,Food & Beverage,India,Australia,208,826.45,36318.77,Chennai Port,Air,2025,7
+SHP00545,2024-07-28,Export,Tea,Food & Beverage,India,United Kingdom,3641,66383.64,158166.02,Nhava Sheva Port,Sea,2024,7
+SHP00546,2026-10-07,Import,Automobile Parts,Automotive,China,India,2602,51222.94,236038.98,Tuticorin Port,Rail,2026,10
+SHP00547,2024-03-05,Export,T-Shirts,Textiles,India,South Korea,1246,1980.83,174522.51,Mundra Port,Rail,2024,3
+SHP00548,2025-01-06,Import,Tea,Food & Beverage,South Korea,India,3175,65851.57,75276.57,Kolkata Port,Rail,2025,1
+SHP00549,2026-06-26,Import,Seafood,Food & Beverage,UAE,India,1681,19547.84,234057.87,Kolkata Port,Rail,2026,6
+SHP00550,2026-03-07,Export,Automobile Parts,Automotive,India,United Kingdom,395,7374.32,39430.97,Mundra Port,Road,2026,3
+SHP00551,2026-09-12,Export,Coffee,Food & Beverage,India,Australia,476,10290.51,19404.76,Mundra Port,Air,2026,9
+SHP00552,2026-06-08,Export,Cotton Towels,Textiles,India,United Kingdom,2311,33972.81,167440.91,Kolkata Port,Sea,2026,6
+SHP00553,2024-03-27,Export,Seafood,Food & Beverage,India,Malaysia,1319,12412.7,23646.27,Nhava Sheva Port,Rail,2024,3
+SHP00554,2024-07-06,Export,Machinery,Industrial Equipment,India,UAE,539,4860.08,15845.24,Mundra Port,Air,2024,7
+SHP00555,2026-09-26,Import,Automobile Parts,Automotive,Saudi Arabia,India,2895,58412.5,231866.24,Kolkata Port,Sea,2026,9
+SHP00556,2026-02-12,Export,Seafood,Food & Beverage,India,United Kingdom,2103,47289.83,185871.09,Kandla Port,Road,2026,2
+SHP00557,2026-09-30,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,4503,39725.84,596051.43,Cochin Port,Air,2026,9
+SHP00558,2024-05-21,Import,Leather Bags,Leather Goods,Singapore,India,2207,30085.44,182797.11,Visakhapatnam Port,Air,2024,5
+SHP00559,2024-02-08,Export,Pharmaceuticals,Pharmaceuticals,India,Germany,2677,48402.54,319032.86,Visakhapatnam Port,Air,2024,2
+SHP00560,2026-12-09,Export,Spices,Agriculture,India,United Kingdom,2369,19426.94,274995.65,Mundra Port,Sea,2026,12
+SHP00561,2026-12-07,Import,Cotton Towels,Textiles,South Korea,India,1113,5153.46,8421.77,Mundra Port,Rail,2026,12
+SHP00562,2025-01-27,Import,Cotton Towels,Textiles,Malaysia,India,3233,53397.67,309062.52,Cochin Port,Sea,2025,1
+SHP00563,2026-01-20,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,630,330.46,104544.89,Kandla Port,Sea,2026,1
+SHP00564,2026-08-16,Import,Automobile Parts,Automotive,Saudi Arabia,India,3457,71166.69,495652.3,Chennai Port,Road,2026,8
+SHP00565,2026-12-19,Import,Seafood,Food & Beverage,United States,India,2539,5415.17,102652.31,Mundra Port,Sea,2026,12
+SHP00566,2025-04-18,Export,Coffee,Food & Beverage,India,Germany,4360,71898.74,451107.07,Nhava Sheva Port,Rail,2025,4
+SHP00567,2024-08-04,Export,Machinery,Industrial Equipment,India,Japan,3548,78389.64,112443.42,Nhava Sheva Port,Rail,2024,8
+SHP00568,2026-10-30,Export,Machinery,Industrial Equipment,India,United Kingdom,4423,110403.18,357626.82,Tuticorin Port,Road,2026,10
+SHP00569,2025-10-26,Export,Electronics,Electronics,India,France,3577,74003.28,213097.14,Kolkata Port,Air,2025,10
+SHP00570,2026-02-07,Export,Automobile Parts,Automotive,India,Japan,3715,89173.54,7559.36,Chennai Port,Road,2026,2
+SHP00571,2024-02-03,Import,Tea,Food & Beverage,UAE,India,2510,61778.58,100998.54,Tuticorin Port,Sea,2024,2
+SHP00572,2025-07-19,Import,T-Shirts,Textiles,UAE,India,3821,34466.42,101778.67,Tuticorin Port,Air,2025,7
+SHP00573,2025-04-22,Export,Tea,Food & Beverage,India,United States,4723,47773.13,781103.72,Mundra Port,Road,2025,4
+SHP00574,2026-09-15,Import,Leather Bags,Leather Goods,South Korea,India,4770,97899.38,90509.8,Cochin Port,Sea,2026,9
+SHP00575,2026-02-20,Import,Cotton Towels,Textiles,France,India,2789,24623.16,411241.46,Visakhapatnam Port,Sea,2026,2
+SHP00576,2025-04-09,Import,Machinery,Industrial Equipment,France,India,3183,4909.37,303467.97,Tuticorin Port,Air,2025,4
+SHP00577,2025-10-31,Import,Rice,Agriculture,UAE,India,3268,79352.92,444466.16,Mundra Port,Air,2025,10
+SHP00578,2026-06-03,Export,Electronics,Electronics,India,United Kingdom,1132,9663.85,98146.81,Chennai Port,Rail,2026,6
+SHP00579,2025-06-21,Import,Electronics,Electronics,Saudi Arabia,India,3609,69981.63,90971.27,Nhava Sheva Port,Rail,2025,6
+SHP00580,2025-02-09,Export,Electronics,Electronics,India,Netherlands,4730,23949.23,528092.38,Kolkata Port,Air,2025,2
+SHP00581,2024-05-26,Export,Electronics,Electronics,India,Australia,4768,11547.84,579650.84,Visakhapatnam Port,Road,2024,5
+SHP00582,2025-12-14,Import,Automobile Parts,Automotive,Australia,India,4915,80872.22,683201.07,Nhava Sheva Port,Road,2025,12
+SHP00583,2026-06-24,Import,Leather Bags,Leather Goods,UAE,India,1962,10108.6,134475.68,Mundra Port,Sea,2026,6
+SHP00584,2024-04-21,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,2406,1300.65,301942.29,Mundra Port,Road,2024,4
+SHP00585,2026-07-10,Export,Cotton Towels,Textiles,India,Australia,1762,32689.19,69975.73,Cochin Port,Rail,2026,7
+SHP00586,2024-10-16,Import,Electronics,Electronics,Malaysia,India,4365,5580.01,141063.26,Cochin Port,Air,2024,10
+SHP00587,2025-07-09,Import,Leather Bags,Leather Goods,Netherlands,India,118,218.49,14106.47,Tuticorin Port,Sea,2025,7
+SHP00588,2024-02-09,Export,Machinery,Industrial Equipment,India,China,1943,47601.29,179766.71,Mundra Port,Road,2024,2
+SHP00589,2026-09-19,Import,Rice,Agriculture,Germany,India,4151,100356.34,422581.69,Chennai Port,Sea,2026,9
+SHP00590,2025-05-21,Export,Automobile Parts,Automotive,India,Japan,3272,61058.43,17244.28,Tuticorin Port,Road,2025,5
+SHP00591,2025-09-11,Import,Spices,Agriculture,Singapore,India,557,8755.85,88231.34,Chennai Port,Road,2025,9
+SHP00592,2025-04-06,Import,Automobile Parts,Automotive,China,India,1174,2790.97,82218.59,Kolkata Port,Rail,2025,4
+SHP00593,2025-05-07,Import,Electronics,Electronics,Singapore,India,2747,31149.32,69926.09,Nhava Sheva Port,Air,2025,5
+SHP00594,2024-10-09,Export,Seafood,Food & Beverage,India,Canada,4341,98788.81,340991.82,Nhava Sheva Port,Air,2024,10
+SHP00595,2025-10-12,Import,Spices,Agriculture,Saudi Arabia,India,1019,4857.12,154312.27,Nhava Sheva Port,Sea,2025,10
+SHP00596,2025-10-14,Export,Electronics,Electronics,India,Singapore,3679,68764.64,545457.13,Cochin Port,Air,2025,10
+SHP00597,2025-01-19,Import,Rice,Agriculture,United Kingdom,India,264,5044.7,29286.24,Cochin Port,Air,2025,1
+SHP00598,2025-04-20,Import,Machinery,Industrial Equipment,UAE,India,2993,6497.78,421441.55,Nhava Sheva Port,Rail,2025,4
+SHP00599,2026-02-04,Import,Electronics,Electronics,Japan,India,3931,14192.15,143089.38,Chennai Port,Rail,2026,2
+SHP00600,2024-01-31,Export,Electronics,Electronics,India,Germany,1711,32496.78,23564.35,Kandla Port,Rail,2024,1
+SHP00601,2025-10-27,Export,Coffee,Food & Beverage,India,China,3366,65469.12,370972.02,Visakhapatnam Port,Road,2025,10
+SHP00602,2026-03-18,Import,Spices,Agriculture,United States,India,3749,43230.21,593251.21,Kolkata Port,Rail,2026,3
+SHP00603,2024-03-21,Export,Spices,Agriculture,India,France,453,2223.45,36348.99,Cochin Port,Road,2024,3
+SHP00604,2026-08-02,Import,Electronics,Electronics,Singapore,India,496,8586.17,80775.72,Kandla Port,Rail,2026,8
+SHP00605,2024-07-04,Import,Rice,Agriculture,France,India,4845,113656.4,610025.8,Nhava Sheva Port,Rail,2024,7
+SHP00606,2026-04-26,Export,Leather Bags,Leather Goods,India,UAE,1515,17348.69,244820.84,Kolkata Port,Rail,2026,4
+SHP00607,2024-07-03,Export,Automobile Parts,Automotive,India,Canada,1393,25095.86,33419.28,Mundra Port,Rail,2024,7
+SHP00608,2026-01-13,Import,Spices,Agriculture,Canada,India,3196,58251.8,561166.7,Nhava Sheva Port,Rail,2026,1
+SHP00609,2026-02-18,Import,Rice,Agriculture,Australia,India,4682,102106.81,728311.79,Nhava Sheva Port,Air,2026,2
+SHP00610,2025-01-01,Import,Electronics,Electronics,Singapore,India,2585,47326.21,447339.34,Cochin Port,Air,2025,1
+SHP00611,2024-08-28,Import,Coffee,Food & Beverage,UAE,India,2123,1067.34,192296.49,Kandla Port,Sea,2024,8
+SHP00612,2026-10-07,Import,Coffee,Food & Beverage,Malaysia,India,3947,45203.86,318340.61,Chennai Port,Air,2026,10
+SHP00613,2025-07-23,Import,Cotton Towels,Textiles,United Kingdom,India,1264,1978.9,81054.67,Nhava Sheva Port,Sea,2025,7
+SHP00614,2025-09-03,Export,T-Shirts,Textiles,India,UAE,942,9929.18,31771.98,Cochin Port,Air,2025,9
+SHP00615,2026-07-21,Export,Cotton Towels,Textiles,India,United States,2501,20523.16,404562.51,Mundra Port,Rail,2026,7
+SHP00616,2024-05-12,Export,Leather Bags,Leather Goods,India,United Kingdom,1049,18280.46,53337.98,Visakhapatnam Port,Air,2024,5
+SHP00617,2025-03-04,Import,T-Shirts,Textiles,Malaysia,India,4383,108182.49,386107.28,Cochin Port,Rail,2025,3
+SHP00618,2025-10-10,Export,Spices,Agriculture,India,Malaysia,2948,68370.64,328240.98,Kandla Port,Rail,2025,10
+SHP00619,2026-10-05,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,2429,59475.5,5541.53,Chennai Port,Rail,2026,10
+SHP00620,2024-08-29,Import,Pharmaceuticals,Pharmaceuticals,China,India,3441,4570.36,221041.95,Kolkata Port,Sea,2024,8
+SHP00621,2025-02-16,Export,Tea,Food & Beverage,India,France,605,4738.82,55775.41,Tuticorin Port,Sea,2025,2
+SHP00622,2024-08-21,Export,Automobile Parts,Automotive,India,China,4710,72894.95,33831.43,Nhava Sheva Port,Air,2024,8
+SHP00623,2025-11-07,Export,Machinery,Industrial Equipment,India,Japan,3937,78629.4,460338.04,Kandla Port,Air,2025,11
+SHP00624,2026-08-01,Export,Leather Bags,Leather Goods,India,France,3441,79862.83,41195.54,Cochin Port,Road,2026,8
+SHP00625,2024-02-08,Import,Pharmaceuticals,Pharmaceuticals,Netherlands,India,2767,55418.79,442911.6,Tuticorin Port,Sea,2024,2
+SHP00626,2024-11-01,Export,Cotton Towels,Textiles,India,Australia,3123,49148.12,474534.32,Visakhapatnam Port,Air,2024,11
+SHP00627,2024-08-27,Export,Seafood,Food & Beverage,India,South Korea,2626,46753.39,132157.49,Mundra Port,Rail,2024,8
+SHP00628,2025-05-01,Export,Leather Bags,Leather Goods,India,South Korea,2529,14061.92,141150.21,Mundra Port,Road,2025,5
+SHP00629,2024-03-17,Import,T-Shirts,Textiles,Japan,India,4195,3433.11,368799.43,Nhava Sheva Port,Air,2024,3
+SHP00630,2025-11-27,Export,Seafood,Food & Beverage,India,South Korea,4339,34264.63,261494.85,Mundra Port,Air,2025,11
+SHP00631,2025-02-24,Import,Leather Bags,Leather Goods,China,India,4329,13301.86,248288.39,Chennai Port,Sea,2025,2
+SHP00632,2025-11-13,Export,Cotton Towels,Textiles,India,United States,4314,82834.27,581133.51,Chennai Port,Road,2025,11
+SHP00633,2025-03-05,Export,Coffee,Food & Beverage,India,Germany,2397,16925.0,140964.36,Kandla Port,Sea,2025,3
+SHP00634,2025-07-12,Import,Rice,Agriculture,Singapore,India,987,570.85,111416.71,Mundra Port,Air,2025,7
+SHP00635,2025-12-18,Export,Tea,Food & Beverage,India,United Kingdom,2370,34216.3,76994.06,Cochin Port,Road,2025,12
+SHP00636,2026-06-27,Import,Rice,Agriculture,UAE,India,3906,88282.05,42892.45,Visakhapatnam Port,Sea,2026,6
+SHP00637,2024-06-25,Export,Electronics,Electronics,India,United Kingdom,4933,110023.87,562587.85,Kandla Port,Road,2024,6
+SHP00638,2025-10-01,Export,Coffee,Food & Beverage,India,Canada,4420,9493.86,734849.53,Kandla Port,Air,2025,10
+SHP00639,2024-07-09,Export,T-Shirts,Textiles,India,Japan,2592,44517.74,332860.57,Kandla Port,Rail,2024,7
+SHP00640,2025-04-19,Import,Rice,Agriculture,South Korea,India,2163,49400.69,155281.1,Tuticorin Port,Road,2025,4
+SHP00641,2026-07-17,Export,Cotton Towels,Textiles,India,United States,3943,11827.42,343829.88,Nhava Sheva Port,Road,2026,7
+SHP00642,2025-12-14,Import,Spices,Agriculture,United States,India,3373,69063.23,485114.59,Tuticorin Port,Sea,2025,12
+SHP00643,2025-09-10,Export,Electronics,Electronics,India,Malaysia,3436,21016.87,155915.4,Nhava Sheva Port,Rail,2025,9
+SHP00644,2026-02-25,Import,Automobile Parts,Automotive,Germany,India,4891,53275.13,863146.71,Tuticorin Port,Air,2026,2
+SHP00645,2024-12-20,Import,Seafood,Food & Beverage,Canada,India,4753,99581.79,106227.03,Kandla Port,Road,2024,12
+SHP00646,2024-07-18,Export,Rice,Agriculture,India,Singapore,3374,6499.23,72056.98,Visakhapatnam Port,Road,2024,7
+SHP00647,2026-10-09,Import,T-Shirts,Textiles,Germany,India,1188,26378.45,193382.13,Chennai Port,Air,2026,10
+SHP00648,2024-11-01,Export,Spices,Agriculture,India,Singapore,3244,50172.32,264692.36,Kolkata Port,Road,2024,11
+SHP00649,2025-09-05,Export,Electronics,Electronics,India,Canada,2870,71058.83,303431.9,Visakhapatnam Port,Air,2025,9
+SHP00650,2025-08-25,Import,Automobile Parts,Automotive,Saudi Arabia,India,485,107.14,49317.41,Tuticorin Port,Sea,2025,8
+SHP00651,2025-07-31,Import,Coffee,Food & Beverage,China,India,4884,48731.84,286332.61,Visakhapatnam Port,Rail,2025,7
+SHP00652,2026-02-20,Export,Spices,Agriculture,India,Germany,1470,17605.91,52191.43,Visakhapatnam Port,Road,2026,2
+SHP00653,2026-05-04,Import,Tea,Food & Beverage,South Korea,India,1078,3805.43,15922.91,Chennai Port,Air,2026,5
+SHP00654,2026-09-23,Export,Rice,Agriculture,India,United States,1174,18933.83,89250.15,Kandla Port,Rail,2026,9
+SHP00655,2025-01-03,Export,Spices,Agriculture,India,China,4572,93898.69,322230.99,Kolkata Port,Air,2025,1
+SHP00656,2026-05-19,Import,Pharmaceuticals,Pharmaceuticals,Japan,India,1989,35525.18,99303.97,Tuticorin Port,Sea,2026,5
+SHP00657,2024-03-18,Export,Seafood,Food & Beverage,India,Australia,977,14255.08,169205.97,Mundra Port,Air,2024,3
+SHP00658,2026-12-14,Export,Leather Bags,Leather Goods,India,Saudi Arabia,690,9093.68,76308.87,Kolkata Port,Rail,2026,12
+SHP00659,2024-06-08,Export,Pharmaceuticals,Pharmaceuticals,India,UAE,2864,38574.71,11225.29,Kandla Port,Rail,2024,6
+SHP00660,2025-11-09,Export,Automobile Parts,Automotive,India,France,2463,18158.15,20413.52,Cochin Port,Road,2025,11
+SHP00661,2024-05-05,Export,Pharmaceuticals,Pharmaceuticals,India,United Kingdom,4742,7018.98,845427.18,Chennai Port,Road,2024,5
+SHP00662,2026-09-19,Import,Rice,Agriculture,Saudi Arabia,India,679,14473.46,34939.36,Nhava Sheva Port,Road,2026,9
+SHP00663,2025-07-17,Export,Cotton Towels,Textiles,India,Canada,963,14613.31,157935.28,Nhava Sheva Port,Rail,2025,7
+SHP00664,2026-01-27,Import,Tea,Food & Beverage,France,India,1984,24256.34,286267.82,Chennai Port,Road,2026,1
+SHP00665,2024-06-21,Import,Pharmaceuticals,Pharmaceuticals,South Korea,India,1312,27516.36,178420.86,Visakhapatnam Port,Rail,2024,6
+SHP00666,2025-05-02,Export,Seafood,Food & Beverage,India,Netherlands,1420,7709.53,188457.11,Tuticorin Port,Sea,2025,5
+SHP00667,2025-06-25,Import,Cotton Towels,Textiles,United Kingdom,India,3851,38852.24,214282.54,Kolkata Port,Rail,2025,6
+SHP00668,2026-03-09,Export,Tea,Food & Beverage,India,United Kingdom,4395,95735.79,18070.57,Kandla Port,Rail,2026,3
+SHP00669,2025-10-08,Import,T-Shirts,Textiles,Saudi Arabia,India,2948,70496.57,232473.05,Cochin Port,Road,2025,10
+SHP00670,2025-07-07,Export,T-Shirts,Textiles,India,Singapore,4835,47869.47,675066.96,Kolkata Port,Air,2025,7
+SHP00671,2026-11-30,Export,Machinery,Industrial Equipment,India,Canada,1523,12136.93,5913.63,Chennai Port,Sea,2026,11
+SHP00672,2024-01-25,Export,T-Shirts,Textiles,India,Saudi Arabia,901,15497.55,58177.5,Cochin Port,Road,2024,1
+SHP00673,2025-01-30,Import,Cotton Towels,Textiles,Malaysia,India,803,1293.37,86528.6,Kolkata Port,Sea,2025,1
+SHP00674,2024-09-02,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,3129,51561.5,507466.55,Nhava Sheva Port,Sea,2024,9
+SHP00675,2025-01-12,Export,Tea,Food & Beverage,India,Japan,670,10747.98,111380.65,Cochin Port,Rail,2025,1
+SHP00676,2025-10-24,Export,Rice,Agriculture,India,France,656,4642.33,8596.85,Visakhapatnam Port,Road,2025,10
+SHP00677,2024-05-03,Export,Tea,Food & Beverage,India,United Kingdom,3659,7029.24,645217.49,Kolkata Port,Rail,2024,5
+SHP00678,2024-12-31,Export,T-Shirts,Textiles,India,United Kingdom,4478,86263.93,183028.38,Mundra Port,Rail,2024,12
+SHP00679,2025-06-14,Import,Cotton Towels,Textiles,United States,India,626,8995.21,29175.45,Kandla Port,Sea,2025,6
+SHP00680,2026-10-16,Import,Machinery,Industrial Equipment,Netherlands,India,57,1330.14,6857.09,Cochin Port,Air,2026,10
+SHP00681,2025-11-06,Export,Pharmaceuticals,Pharmaceuticals,India,UAE,4272,75822.11,594817.61,Kandla Port,Rail,2025,11
+SHP00682,2026-04-07,Import,Spices,Agriculture,Germany,India,77,749.5,9601.02,Kandla Port,Sea,2026,4
+SHP00683,2026-01-05,Export,Machinery,Industrial Equipment,India,Singapore,3331,5225.77,597810.61,Mundra Port,Road,2026,1
+SHP00684,2026-12-30,Export,T-Shirts,Textiles,India,South Korea,3815,72710.99,204532.23,Kolkata Port,Air,2026,12
+SHP00685,2024-03-21,Export,Machinery,Industrial Equipment,India,Germany,2498,43609.79,403601.87,Tuticorin Port,Rail,2024,3
+SHP00686,2024-06-22,Export,Seafood,Food & Beverage,India,Germany,1196,1298.04,7791.82,Kolkata Port,Rail,2024,6
+SHP00687,2026-03-07,Import,Spices,Agriculture,Netherlands,India,2570,32361.87,446567.79,Kandla Port,Sea,2026,3
+SHP00688,2024-03-16,Export,Cotton Towels,Textiles,India,Australia,400,4102.64,15871.49,Kandla Port,Air,2024,3
+SHP00689,2025-04-22,Import,Cotton Towels,Textiles,Canada,India,1209,14900.43,6520.4,Chennai Port,Air,2025,4
+SHP00690,2024-09-24,Import,Rice,Agriculture,Netherlands,India,459,10389.75,67974.04,Mundra Port,Rail,2024,9
+SHP00691,2024-12-15,Import,T-Shirts,Textiles,United States,India,4122,61646.32,459940.5,Mundra Port,Air,2024,12
+SHP00692,2026-05-22,Export,Seafood,Food & Beverage,India,Netherlands,3343,27549.75,587371.39,Nhava Sheva Port,Road,2026,5
+SHP00693,2025-03-12,Import,Pharmaceuticals,Pharmaceuticals,United Kingdom,India,2798,4946.59,142006.94,Visakhapatnam Port,Air,2025,3
+SHP00694,2026-01-27,Import,Leather Bags,Leather Goods,Germany,India,4817,5825.36,95349.03,Visakhapatnam Port,Air,2026,1
+SHP00695,2024-02-02,Export,T-Shirts,Textiles,India,UAE,109,506.79,1947.52,Cochin Port,Rail,2024,2
+SHP00696,2026-09-01,Import,Coffee,Food & Beverage,United Kingdom,India,2269,29888.53,170950.04,Nhava Sheva Port,Sea,2026,9
+SHP00697,2025-01-03,Export,Pharmaceuticals,Pharmaceuticals,India,United States,2517,22216.98,7081.5,Kolkata Port,Air,2025,1
+SHP00698,2024-08-28,Import,Pharmaceuticals,Pharmaceuticals,Australia,India,4471,57170.73,378382.74,Kolkata Port,Road,2024,8
+SHP00699,2024-04-18,Import,T-Shirts,Textiles,France,India,1272,21870.83,221844.61,Kandla Port,Rail,2024,4
+SHP00700,2024-12-27,Import,Machinery,Industrial Equipment,UAE,India,492,7966.73,25948.81,Visakhapatnam Port,Road,2024,12
+SHP00701,2025-11-15,Export,Cotton Towels,Textiles,India,United States,479,11082.41,15954.53,Chennai Port,Rail,2025,11
+SHP00702,2026-11-20,Import,T-Shirts,Textiles,Germany,India,3693,55022.47,221665.2,Kolkata Port,Road,2026,11
+SHP00703,2025-04-16,Import,Automobile Parts,Automotive,Germany,India,853,5186.7,64352.02,Kolkata Port,Rail,2025,4
+SHP00704,2025-03-27,Import,Leather Bags,Leather Goods,Malaysia,India,4018,6218.32,319768.43,Kolkata Port,Rail,2025,3
+SHP00705,2024-12-30,Export,Automobile Parts,Automotive,India,United Kingdom,3799,68577.9,434984.58,Cochin Port,Air,2024,12
+SHP00706,2025-11-18,Import,Cotton Towels,Textiles,Canada,India,4708,7906.44,123807.53,Kandla Port,Rail,2025,11
+SHP00707,2026-05-06,Import,Automobile Parts,Automotive,Germany,India,2467,37424.82,351644.6,Nhava Sheva Port,Air,2026,5
+SHP00708,2024-06-26,Export,Spices,Agriculture,India,Japan,1823,27110.21,275243.92,Cochin Port,Sea,2024,6
+SHP00709,2026-05-26,Import,Coffee,Food & Beverage,Australia,India,3607,52556.81,579805.15,Nhava Sheva Port,Sea,2026,5
+SHP00710,2026-05-05,Import,Cotton Towels,Textiles,Japan,India,4180,4321.24,403535.81,Kandla Port,Sea,2026,5
+SHP00711,2026-07-15,Export,Coffee,Food & Beverage,India,United States,4625,87303.13,579893.84,Visakhapatnam Port,Air,2026,7
+SHP00712,2024-09-28,Export,Tea,Food & Beverage,India,Germany,793,471.89,96023.05,Nhava Sheva Port,Rail,2024,9
+SHP00713,2024-02-19,Export,Leather Bags,Leather Goods,India,France,1185,25927.96,87872.66,Tuticorin Port,Rail,2024,2
+SHP00714,2024-01-03,Import,Electronics,Electronics,Canada,India,2777,37119.67,152160.21,Cochin Port,Air,2024,1
+SHP00715,2024-06-14,Export,Seafood,Food & Beverage,India,UAE,4266,100865.27,520828.38,Chennai Port,Sea,2024,6
+SHP00716,2026-02-23,Export,Leather Bags,Leather Goods,India,Malaysia,384,3558.21,12747.88,Mundra Port,Air,2026,2
+SHP00717,2024-10-10,Export,Coffee,Food & Beverage,India,Saudi Arabia,980,15970.23,130588.58,Kolkata Port,Air,2024,10
+SHP00718,2025-10-18,Export,Tea,Food & Beverage,India,Saudi Arabia,3514,24855.24,46664.92,Tuticorin Port,Rail,2025,10
+SHP00719,2026-09-22,Import,Leather Bags,Leather Goods,Canada,India,4407,75016.16,426810.34,Cochin Port,Rail,2026,9
+SHP00720,2026-01-23,Import,Coffee,Food & Beverage,Japan,India,765,1673.99,123803.29,Cochin Port,Sea,2026,1
+SHP00721,2024-08-11,Import,Tea,Food & Beverage,United States,India,1262,15786.3,199078.96,Chennai Port,Road,2024,8
+SHP00722,2026-05-03,Import,Leather Bags,Leather Goods,Australia,India,3491,39126.18,407587.62,Cochin Port,Air,2026,5
+SHP00723,2024-05-08,Import,Coffee,Food & Beverage,South Korea,India,4306,69704.95,324160.54,Tuticorin Port,Road,2024,5
+SHP00724,2026-09-22,Export,Leather Bags,Leather Goods,India,Singapore,4696,16306.7,669198.74,Nhava Sheva Port,Road,2026,9
+SHP00725,2025-04-09,Export,Automobile Parts,Automotive,India,Singapore,437,1695.03,22994.94,Nhava Sheva Port,Air,2025,4
+SHP00726,2025-08-07,Import,Rice,Agriculture,South Korea,India,1307,5488.25,29814.35,Tuticorin Port,Air,2025,8
+SHP00727,2026-06-21,Export,Automobile Parts,Automotive,India,United Kingdom,1730,24478.95,14142.16,Tuticorin Port,Road,2026,6
+SHP00728,2024-10-29,Export,Leather Bags,Leather Goods,India,Saudi Arabia,1381,18552.83,32626.43,Chennai Port,Rail,2024,10
+SHP00729,2026-10-19,Import,Leather Bags,Leather Goods,Australia,India,1328,407.03,177224.4,Tuticorin Port,Road,2026,10
+SHP00730,2026-08-28,Export,Pharmaceuticals,Pharmaceuticals,India,Netherlands,1254,25116.98,165127.72,Kandla Port,Road,2026,8
+SHP00731,2024-08-18,Export,Cotton Towels,Textiles,India,United Kingdom,4563,14138.58,29265.33,Kolkata Port,Rail,2024,8
+SHP00732,2026-01-01,Import,Automobile Parts,Automotive,UAE,India,1648,24174.68,68460.57,Cochin Port,Air,2026,1
+SHP00733,2024-02-16,Import,Spices,Agriculture,South Korea,India,3699,62850.35,637918.51,Visakhapatnam Port,Air,2024,2
+SHP00734,2026-10-01,Export,Pharmaceuticals,Pharmaceuticals,India,Malaysia,4240,100048.62,694103.08,Tuticorin Port,Rail,2026,10
+SHP00735,2024-10-29,Export,Automobile Parts,Automotive,India,China,3104,1559.24,196780.56,Cochin Port,Rail,2024,10
+SHP00736,2024-06-28,Import,Seafood,Food & Beverage,Japan,India,3454,69533.86,184363.66,Visakhapatnam Port,Rail,2024,6
+SHP00737,2024-10-12,Import,Rice,Agriculture,Germany,India,2534,30333.01,396367.26,Tuticorin Port,Sea,2024,10
+SHP00738,2026-02-08,Import,Cotton Towels,Textiles,China,India,2289,23988.6,231039.9,Nhava Sheva Port,Air,2026,2
+SHP00739,2025-01-15,Export,Tea,Food & Beverage,India,Saudi Arabia,4068,5074.33,606425.7,Cochin Port,Rail,2025,1
+SHP00740,2026-08-07,Import,Cotton Towels,Textiles,France,India,70,281.39,3880.11,Kandla Port,Sea,2026,8
+SHP00741,2025-08-12,Export,Rice,Agriculture,India,Japan,2054,1859.64,283698.21,Kandla Port,Sea,2025,8
+SHP00742,2026-01-10,Export,Pharmaceuticals,Pharmaceuticals,India,China,2162,34104.04,187521.6,Mundra Port,Road,2026,1
+SHP00743,2026-11-15,Import,Tea,Food & Beverage,United Kingdom,India,4814,7948.19,283560.19,Nhava Sheva Port,Road,2026,11
+SHP00744,2024-11-30,Import,Tea,Food & Beverage,Australia,India,3486,55702.55,599654.16,Chennai Port,Road,2024,11
+SHP00745,2025-08-20,Import,Spices,Agriculture,Germany,India,1551,29723.82,168407.15,Nhava Sheva Port,Road,2025,8
+SHP00746,2025-10-09,Export,Tea,Food & Beverage,India,Netherlands,3019,7778.96,317744.62,Nhava Sheva Port,Sea,2025,10
+SHP00747,2024-10-07,Export,Automobile Parts,Automotive,India,France,4022,41899.04,667336.33,Nhava Sheva Port,Sea,2024,10
+SHP00748,2025-03-22,Import,Spices,Agriculture,Germany,India,1593,31730.4,161594.92,Mundra Port,Rail,2025,3
+SHP00749,2026-08-01,Import,T-Shirts,Textiles,South Korea,India,1125,25988.13,98273.53,Cochin Port,Road,2026,8
+SHP00750,2024-10-11,Export,Pharmaceuticals,Pharmaceuticals,India,Saudi Arabia,2852,12750.54,160378.79,Mundra Port,Air,2024,10
+SHP00751,2024-09-20,Import,Seafood,Food & Beverage,Germany,India,2568,8496.32,64659.28,Mundra Port,Rail,2024,9
+SHP00752,2024-08-16,Import,Cotton Towels,Textiles,France,India,4017,76250.23,38434.72,Mundra Port,Sea,2024,8
+SHP00753,2026-11-17,Import,Leather Bags,Leather Goods,United States,India,2122,2702.11,118180.45,Chennai Port,Sea,2026,11
+SHP00754,2024-09-10,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,1563,26306.69,11266.3,Nhava Sheva Port,Road,2024,9
+SHP00755,2025-12-13,Export,Rice,Agriculture,India,South Korea,4151,81209.72,461202.02,Mundra Port,Sea,2025,12
+SHP00756,2024-01-29,Import,Seafood,Food & Beverage,Germany,India,2358,10516.64,321195.4,Chennai Port,Sea,2024,1
+SHP00757,2025-03-14,Export,Automobile Parts,Automotive,India,Canada,4878,23371.08,594567.59,Mundra Port,Air,2025,3
+SHP00758,2025-12-27,Export,Electronics,Electronics,India,Germany,4262,24904.33,94132.64,Tuticorin Port,Sea,2025,12
+SHP00759,2026-08-12,Import,Spices,Agriculture,United Kingdom,India,4111,78538.14,523914.49,Chennai Port,Sea,2026,8
+SHP00760,2025-11-02,Export,T-Shirts,Textiles,India,China,2373,27366.04,315701.66,Kandla Port,Air,2025,11
+SHP00761,2026-04-14,Export,Electronics,Electronics,India,Germany,620,13881.75,89796.88,Tuticorin Port,Air,2026,4
+SHP00762,2024-01-27,Export,Machinery,Industrial Equipment,India,United States,3297,36477.5,393073.59,Mundra Port,Sea,2024,1
+SHP00763,2024-10-20,Export,Electronics,Electronics,India,Canada,4887,119456.64,654735.46,Nhava Sheva Port,Sea,2024,10
+SHP00764,2026-01-14,Import,Automobile Parts,Automotive,Germany,India,4923,104032.5,364122.05,Kolkata Port,Rail,2026,1
+SHP00765,2026-10-19,Export,Seafood,Food & Beverage,India,France,4817,71881.78,658107.81,Visakhapatnam Port,Road,2026,10
+SHP00766,2026-09-01,Export,Leather Bags,Leather Goods,India,Saudi Arabia,2334,8997.28,193546.91,Mundra Port,Road,2026,9
+SHP00767,2026-09-29,Export,Coffee,Food & Beverage,India,Netherlands,1152,1079.59,153593.98,Mundra Port,Rail,2026,9
+SHP00768,2024-02-24,Import,Electronics,Electronics,Malaysia,India,2728,10878.91,307473.11,Mundra Port,Sea,2024,2
+SHP00769,2026-11-30,Export,Leather Bags,Leather Goods,India,Germany,2454,40785.26,219055.24,Cochin Port,Road,2026,11
+SHP00770,2024-02-06,Import,Electronics,Electronics,United States,India,3192,36270.26,490966.7,Kandla Port,Rail,2024,2
+SHP00771,2024-03-14,Import,Rice,Agriculture,Saudi Arabia,India,2532,56059.91,79043.15,Visakhapatnam Port,Air,2024,3
+SHP00772,2025-10-01,Export,Leather Bags,Leather Goods,India,France,946,13535.0,84495.36,Kandla Port,Rail,2025,10
+SHP00773,2024-11-16,Import,Electronics,Electronics,Singapore,India,4102,60947.18,284055.26,Tuticorin Port,Road,2024,11
+SHP00774,2025-10-18,Import,Cotton Towels,Textiles,Malaysia,India,419,1415.93,28165.6,Chennai Port,Road,2025,10
+SHP00775,2026-02-18,Import,Electronics,Electronics,Australia,India,2977,31008.0,35866.79,Kolkata Port,Air,2026,2
+SHP00776,2025-04-25,Export,Pharmaceuticals,Pharmaceuticals,India,United States,586,12745.33,13112.27,Nhava Sheva Port,Sea,2025,4
+SHP00777,2025-10-29,Import,Leather Bags,Leather Goods,Netherlands,India,3510,50149.56,570202.84,Cochin Port,Sea,2025,10
+SHP00778,2026-08-19,Import,Automobile Parts,Automotive,China,India,4722,46650.81,490671.89,Kandla Port,Sea,2026,8
+SHP00779,2025-02-25,Export,Leather Bags,Leather Goods,India,Saudi Arabia,2831,12264.9,156595.97,Visakhapatnam Port,Air,2025,2
+SHP00780,2026-10-14,Import,Spices,Agriculture,Germany,India,2404,16289.13,132034.91,Visakhapatnam Port,Air,2026,10
+SHP00781,2024-07-07,Import,Pharmaceuticals,Pharmaceuticals,Australia,India,2289,4276.52,331014.69,Kandla Port,Rail,2024,7
+SHP00782,2025-03-05,Export,T-Shirts,Textiles,India,Netherlands,2522,32067.38,139677.96,Tuticorin Port,Air,2025,3
+SHP00783,2026-04-28,Export,Tea,Food & Beverage,India,Malaysia,4271,48860.54,588939.78,Nhava Sheva Port,Sea,2026,4
+SHP00784,2026-11-23,Import,Pharmaceuticals,Pharmaceuticals,Japan,India,1794,29758.86,266688.19,Kandla Port,Road,2026,11
+SHP00785,2026-12-27,Export,Pharmaceuticals,Pharmaceuticals,India,Canada,540,7102.23,36094.08,Nhava Sheva Port,Air,2026,12
+SHP00786,2024-11-04,Export,Electronics,Electronics,India,China,2660,57276.75,436725.52,Kolkata Port,Rail,2024,11
+SHP00787,2025-06-30,Export,Machinery,Industrial Equipment,India,United Kingdom,2150,37053.1,94666.89,Kolkata Port,Sea,2025,6
+SHP00788,2024-11-03,Import,Cotton Towels,Textiles,Germany,India,2593,30367.04,263575.47,Visakhapatnam Port,Rail,2024,11
+SHP00789,2024-03-16,Import,Rice,Agriculture,Singapore,India,1167,1076.81,166368.96,Cochin Port,Air,2024,3
+SHP00790,2024-03-27,Export,Cotton Towels,Textiles,India,UAE,737,5884.83,40564.7,Mundra Port,Rail,2024,3
+SHP00791,2026-01-14,Import,Electronics,Electronics,South Korea,India,1201,7270.64,124463.55,Mundra Port,Road,2026,1
+SHP00792,2026-10-13,Import,Coffee,Food & Beverage,Malaysia,India,1051,20363.27,60734.18,Visakhapatnam Port,Air,2026,10
+SHP00793,2026-05-16,Import,Rice,Agriculture,United States,India,1484,8176.68,75490.23,Visakhapatnam Port,Road,2026,5
+SHP00794,2024-04-24,Export,Spices,Agriculture,India,Australia,975,7847.73,75497.25,Kolkata Port,Road,2024,4
+SHP00795,2024-10-23,Export,Leather Bags,Leather Goods,India,Canada,3062,62984.91,17610.2,Chennai Port,Sea,2024,10
+SHP00796,2025-05-05,Export,Spices,Agriculture,India,China,2583,41446.65,327291.39,Mundra Port,Air,2025,5
+SHP00797,2026-06-25,Export,Cotton Towels,Textiles,India,China,2143,16419.72,361449.93,Kolkata Port,Road,2026,6
+SHP00798,2025-03-06,Import,Leather Bags,Leather Goods,Netherlands,India,2648,58284.57,366694.72,Visakhapatnam Port,Sea,2025,3
+SHP00799,2025-07-15,Import,Leather Bags,Leather Goods,Japan,India,3432,79543.91,210122.67,Visakhapatnam Port,Sea,2025,7
+SHP00800,2024-11-24,Export,Spices,Agriculture,India,United States,2932,31189.41,386447.05,Tuticorin Port,Rail,2024,11
+SHP00801,2024-02-26,Import,Machinery,Industrial Equipment,Netherlands,India,1555,24612.35,222056.24,Nhava Sheva Port,Sea,2024,2
+SHP00802,2026-03-31,Import,Machinery,Industrial Equipment,Singapore,India,2620,37937.79,56925.84,Kolkata Port,Air,2026,3
+SHP00803,2026-04-20,Export,Leather Bags,Leather Goods,India,Japan,1143,7617.94,142153.88,Tuticorin Port,Road,2026,4
+SHP00804,2025-02-10,Import,Electronics,Electronics,Australia,India,1540,15336.33,106510.97,Kolkata Port,Sea,2025,2
+SHP00805,2024-02-17,Import,T-Shirts,Textiles,Japan,India,1674,11202.78,257169.75,Chennai Port,Rail,2024,2
+SHP00806,2026-05-28,Export,Rice,Agriculture,India,United States,3064,13539.96,315497.74,Chennai Port,Rail,2026,5
+SHP00807,2026-07-18,Export,T-Shirts,Textiles,India,Germany,1714,8442.3,266398.0,Cochin Port,Road,2026,7
+SHP00808,2026-10-09,Export,Rice,Agriculture,India,China,1742,26272.94,312073.95,Cochin Port,Air,2026,10
+SHP00809,2026-05-06,Import,Electronics,Electronics,France,India,1245,1137.4,218809.76,Kolkata Port,Rail,2026,5
+SHP00810,2025-05-23,Export,Pharmaceuticals,Pharmaceuticals,India,Netherlands,3803,8846.99,325007.9,Tuticorin Port,Rail,2025,5
+SHP00811,2025-03-10,Export,Seafood,Food & Beverage,India,China,4942,32391.82,93699.02,Chennai Port,Sea,2025,3
+SHP00812,2025-11-12,Import,Leather Bags,Leather Goods,Australia,India,4950,88096.32,723461.43,Chennai Port,Road,2025,11
+SHP00813,2026-10-30,Export,Tea,Food & Beverage,India,China,3088,10744.72,496600.48,Chennai Port,Air,2026,10
+SHP00814,2025-06-17,Import,Spices,Agriculture,Japan,India,2828,62136.36,72062.18,Tuticorin Port,Rail,2025,6
+SHP00815,2024-10-17,Export,T-Shirts,Textiles,India,Australia,411,10056.02,37343.25,Cochin Port,Road,2024,10
+SHP00816,2026-05-30,Export,Tea,Food & Beverage,India,Malaysia,2210,28776.24,175845.31,Nhava Sheva Port,Road,2026,5
+SHP00817,2026-10-03,Import,Spices,Agriculture,South Korea,India,3654,5553.75,103972.76,Kolkata Port,Air,2026,10
+SHP00818,2024-03-14,Export,Tea,Food & Beverage,India,United Kingdom,3876,42726.93,694369.55,Kandla Port,Sea,2024,3
+SHP00819,2026-06-23,Export,Seafood,Food & Beverage,India,Saudi Arabia,4024,46487.02,88622.07,Nhava Sheva Port,Sea,2026,6
+SHP00820,2025-12-16,Import,Coffee,Food & Beverage,South Korea,India,2377,11124.94,75960.62,Cochin Port,Air,2025,12
+SHP00821,2024-01-09,Import,Electronics,Electronics,United States,India,2066,39776.05,253063.75,Tuticorin Port,Sea,2024,1
+SHP00822,2025-08-05,Import,Electronics,Electronics,Australia,India,4886,113564.72,102021.86,Tuticorin Port,Air,2025,8
+SHP00823,2024-02-29,Import,Leather Bags,Leather Goods,South Korea,India,3980,45613.1,684662.97,Chennai Port,Road,2024,2
+SHP00824,2024-03-30,Export,Automobile Parts,Automotive,India,Canada,4712,16054.45,733487.04,Cochin Port,Road,2024,3
+SHP00825,2024-04-23,Import,Spices,Agriculture,Malaysia,India,3174,7919.97,150508.46,Kolkata Port,Rail,2024,4
+SHP00826,2024-07-01,Import,Coffee,Food & Beverage,United Kingdom,India,3232,63125.53,170386.48,Nhava Sheva Port,Sea,2024,7
+SHP00827,2025-09-03,Export,Electronics,Electronics,India,Canada,2590,58566.66,283411.84,Tuticorin Port,Sea,2025,9
+SHP00828,2026-01-22,Import,Leather Bags,Leather Goods,Japan,India,3229,38798.71,330081.81,Visakhapatnam Port,Sea,2026,1
+SHP00829,2026-05-15,Export,Pharmaceuticals,Pharmaceuticals,India,United Kingdom,3606,57122.72,66872.0,Tuticorin Port,Rail,2026,5
+SHP00830,2025-04-04,Import,Leather Bags,Leather Goods,Saudi Arabia,India,4348,9924.13,371071.42,Mundra Port,Rail,2025,4
+SHP00831,2025-09-07,Import,Rice,Agriculture,Netherlands,India,2510,52886.05,238727.07,Cochin Port,Sea,2025,9
+SHP00832,2024-06-05,Import,Spices,Agriculture,United States,India,4233,45453.34,79657.51,Cochin Port,Road,2024,6
+SHP00833,2025-06-05,Import,Spices,Agriculture,UAE,India,983,18249.2,82957.78,Nhava Sheva Port,Rail,2025,6
+SHP00834,2024-04-02,Import,Electronics,Electronics,Canada,India,2488,19868.84,325651.47,Kandla Port,Road,2024,4
+SHP00835,2025-11-30,Import,Coffee,Food & Beverage,United Kingdom,India,690,12921.17,75569.77,Mundra Port,Rail,2025,11
+SHP00836,2026-12-30,Import,Cotton Towels,Textiles,China,India,1005,532.6,119326.24,Kandla Port,Rail,2026,12
+SHP00837,2026-09-23,Export,Pharmaceuticals,Pharmaceuticals,India,South Korea,3005,52071.92,521184.82,Visakhapatnam Port,Road,2026,9
+SHP00838,2024-06-28,Import,Rice,Agriculture,UAE,India,1613,4799.37,7786.88,Kolkata Port,Sea,2024,6
+SHP00839,2025-03-04,Export,Machinery,Industrial Equipment,India,United Kingdom,2030,22345.33,230280.21,Kolkata Port,Sea,2025,3
+SHP00840,2025-09-08,Export,Rice,Agriculture,India,Japan,3506,2598.15,110673.12,Nhava Sheva Port,Rail,2025,9
+SHP00841,2026-09-20,Export,Cotton Towels,Textiles,India,South Korea,3732,54911.2,141212.31,Visakhapatnam Port,Sea,2026,9
+SHP00842,2025-11-14,Import,T-Shirts,Textiles,Netherlands,India,3587,87850.21,549003.6,Cochin Port,Sea,2025,11
+SHP00843,2026-09-25,Export,Leather Bags,Leather Goods,India,Saudi Arabia,4891,88871.58,824035.73,Kandla Port,Air,2026,9
+SHP00844,2024-05-04,Import,Electronics,Electronics,Malaysia,India,2637,36708.99,130998.51,Visakhapatnam Port,Rail,2024,5
+SHP00845,2024-08-27,Export,Pharmaceuticals,Pharmaceuticals,India,Netherlands,2890,32710.38,230185.44,Nhava Sheva Port,Road,2024,8
+SHP00846,2025-01-28,Export,Automobile Parts,Automotive,India,Japan,1951,24952.06,207982.94,Tuticorin Port,Rail,2025,1
+SHP00847,2024-09-25,Export,Seafood,Food & Beverage,India,Canada,3247,77938.14,487986.35,Tuticorin Port,Rail,2024,9
+SHP00848,2024-11-27,Import,Tea,Food & Beverage,Canada,India,756,12657.71,18884.27,Kolkata Port,Air,2024,11
+SHP00849,2026-10-04,Import,Electronics,Electronics,Japan,India,2537,15275.35,256530.86,Chennai Port,Road,2026,10
+SHP00850,2025-06-18,Export,Machinery,Industrial Equipment,India,United Kingdom,1481,30705.76,238757.09,Chennai Port,Sea,2025,6
+SHP00851,2025-11-22,Export,T-Shirts,Textiles,India,Malaysia,1907,6089.17,79882.37,Cochin Port,Road,2025,11
+SHP00852,2025-12-28,Import,Spices,Agriculture,Singapore,India,1288,27517.5,202882.97,Mundra Port,Sea,2025,12
+SHP00853,2026-06-15,Export,T-Shirts,Textiles,India,United States,884,18232.97,8371.97,Mundra Port,Air,2026,6
+SHP00854,2024-08-29,Import,Automobile Parts,Automotive,United Kingdom,India,2443,43393.67,336229.39,Kandla Port,Sea,2024,8
+SHP00855,2024-11-11,Export,Automobile Parts,Automotive,India,South Korea,1178,3828.49,44689.17,Visakhapatnam Port,Sea,2024,11
+SHP00856,2025-05-17,Export,Automobile Parts,Automotive,India,Singapore,4187,18620.81,206631.72,Visakhapatnam Port,Road,2025,5
+SHP00857,2025-05-17,Import,Spices,Agriculture,China,India,1919,6951.12,150316.17,Visakhapatnam Port,Rail,2025,5
+SHP00858,2026-11-23,Export,Cotton Towels,Textiles,India,Japan,1242,23970.31,161133.83,Mundra Port,Sea,2026,11
+SHP00859,2025-11-23,Export,Electronics,Electronics,India,France,1396,15307.13,100513.95,Chennai Port,Air,2025,11
+SHP00860,2024-04-28,Export,Electronics,Electronics,India,China,4585,100246.21,598049.45,Tuticorin Port,Road,2024,4
+SHP00861,2024-01-17,Export,Spices,Agriculture,India,Malaysia,1253,22011.85,102021.33,Kolkata Port,Rail,2024,1
+SHP00862,2025-12-08,Export,Coffee,Food & Beverage,India,Singapore,740,826.48,45539.41,Nhava Sheva Port,Road,2025,12
+SHP00863,2025-03-13,Import,Spices,Agriculture,Saudi Arabia,India,2607,34227.64,356518.32,Nhava Sheva Port,Sea,2025,3
+SHP00864,2024-02-27,Export,Coffee,Food & Beverage,India,South Korea,2539,46254.05,451124.28,Mundra Port,Sea,2024,2
+SHP00865,2026-02-02,Export,Machinery,Industrial Equipment,India,Saudi Arabia,2953,9657.97,403579.63,Mundra Port,Rail,2026,2
+SHP00866,2025-09-02,Import,Leather Bags,Leather Goods,Australia,India,1984,40024.45,353235.36,Kolkata Port,Road,2025,9
+SHP00867,2025-09-04,Export,Machinery,Industrial Equipment,India,France,4742,80027.69,612450.52,Kolkata Port,Sea,2025,9
+SHP00868,2025-11-02,Import,Automobile Parts,Automotive,Japan,India,852,3267.01,66262.77,Visakhapatnam Port,Sea,2025,11
+SHP00869,2024-07-07,Import,Electronics,Electronics,United Kingdom,India,3951,21835.81,62808.81,Visakhapatnam Port,Rail,2024,7
+SHP00870,2025-06-24,Export,Machinery,Industrial Equipment,India,China,3655,63186.34,623952.24,Visakhapatnam Port,Air,2025,6
+SHP00871,2024-10-22,Import,Leather Bags,Leather Goods,Canada,India,3799,12949.85,484013.09,Mundra Port,Air,2024,10
+SHP00872,2026-07-21,Export,Cotton Towels,Textiles,India,Canada,1334,31499.64,90366.64,Mundra Port,Rail,2026,7
+SHP00873,2024-08-13,Import,Automobile Parts,Automotive,Malaysia,India,2422,2903.97,70936.03,Tuticorin Port,Road,2024,8
+SHP00874,2026-02-05,Export,Tea,Food & Beverage,India,Japan,279,5530.3,7616.95,Visakhapatnam Port,Sea,2026,2
+SHP00875,2025-09-16,Export,Coffee,Food & Beverage,India,United Kingdom,4054,1020.5,403217.49,Mundra Port,Sea,2025,9
+SHP00876,2026-05-05,Export,Pharmaceuticals,Pharmaceuticals,India,Singapore,4684,53486.06,291028.81,Visakhapatnam Port,Rail,2026,5
+SHP00877,2024-09-28,Import,Spices,Agriculture,Netherlands,India,3825,73017.85,461927.24,Nhava Sheva Port,Road,2024,9
+SHP00878,2024-07-01,Export,Electronics,Electronics,India,Germany,3289,28308.91,33402.79,Kandla Port,Road,2024,7
+SHP00879,2024-06-30,Import,Seafood,Food & Beverage,UAE,India,4735,74939.46,659793.53,Cochin Port,Sea,2024,6
+SHP00880,2024-06-23,Import,Pharmaceuticals,Pharmaceuticals,Saudi Arabia,India,4775,90671.79,823201.02,Kolkata Port,Rail,2024,6
+SHP00881,2026-10-26,Import,T-Shirts,Textiles,Netherlands,India,4406,20521.55,23692.37,Kolkata Port,Air,2026,10
+SHP00882,2026-06-28,Import,Spices,Agriculture,Malaysia,India,2674,27180.11,26758.95,Chennai Port,Road,2026,6
+SHP00883,2026-06-14,Import,Electronics,Electronics,UAE,India,4374,35302.92,208979.43,Mundra Port,Sea,2026,6
+SHP00884,2024-12-10,Export,Rice,Agriculture,India,United Kingdom,2143,41261.23,63116.65,Visakhapatnam Port,Air,2024,12
+SHP00885,2024-04-30,Export,Rice,Agriculture,India,UAE,529,4015.64,10355.95,Nhava Sheva Port,Rail,2024,4
+SHP00886,2025-10-25,Export,Electronics,Electronics,India,South Korea,1040,1546.04,46439.0,Kolkata Port,Rail,2025,10
+SHP00887,2026-11-07,Export,T-Shirts,Textiles,India,Singapore,546,4419.73,54848.73,Mundra Port,Rail,2026,11
+SHP00888,2024-02-29,Export,Machinery,Industrial Equipment,India,Germany,202,1388.78,35046.7,Mundra Port,Air,2024,2
+SHP00889,2024-09-14,Export,Pharmaceuticals,Pharmaceuticals,India,China,3703,8446.27,426482.73,Kolkata Port,Air,2024,9
+SHP00890,2026-02-03,Import,Coffee,Food & Beverage,Saudi Arabia,India,3521,84650.24,354977.01,Chennai Port,Sea,2026,2
+SHP00891,2026-08-09,Export,Machinery,Industrial Equipment,India,United Kingdom,54,91.39,8968.44,Cochin Port,Road,2026,8
+SHP00892,2026-02-17,Export,Machinery,Industrial Equipment,India,Germany,4843,101940.15,252191.52,Nhava Sheva Port,Sea,2026,2
+SHP00893,2025-09-07,Import,Electronics,Electronics,Canada,India,1057,21981.75,138533.73,Cochin Port,Rail,2025,9
+SHP00894,2025-03-07,Export,Machinery,Industrial Equipment,India,Australia,2191,53668.72,280404.68,Cochin Port,Air,2025,3
+SHP00895,2025-10-20,Export,Coffee,Food & Beverage,India,Japan,4961,41403.21,817053.12,Nhava Sheva Port,Sea,2025,10
+SHP00896,2026-09-02,Import,Cotton Towels,Textiles,Netherlands,India,1471,15366.72,237357.23,Kandla Port,Rail,2026,9
+SHP00897,2024-06-15,Import,Spices,Agriculture,UAE,India,3696,62357.8,239623.0,Visakhapatnam Port,Road,2024,6
+SHP00898,2026-03-03,Import,Seafood,Food & Beverage,UAE,India,1072,12515.36,180795.07,Kandla Port,Sea,2026,3
+SHP00899,2025-03-29,Import,Tea,Food & Beverage,Netherlands,India,2981,14754.43,439095.3,Cochin Port,Air,2025,3
+SHP00900,2025-04-24,Export,Automobile Parts,Automotive,India,UAE,2349,29180.17,299075.83,Kolkata Port,Sea,2025,4
+SHP00901,2025-02-05,Export,T-Shirts,Textiles,India,South Korea,2322,33236.49,208826.78,Kolkata Port,Air,2025,2
+SHP00902,2024-05-13,Import,Seafood,Food & Beverage,United States,India,1093,7256.09,113062.96,Kolkata Port,Road,2024,5
+SHP00903,2025-01-27,Import,Seafood,Food & Beverage,Netherlands,India,4415,68161.08,543756.27,Kandla Port,Sea,2025,1
+SHP00904,2026-05-24,Import,Automobile Parts,Automotive,China,India,3383,23667.75,416348.78,Kandla Port,Rail,2026,5
+SHP00905,2026-01-10,Import,Seafood,Food & Beverage,Germany,India,434,3078.25,33318.63,Kandla Port,Road,2026,1
+SHP00906,2024-01-11,Export,Coffee,Food & Beverage,India,Australia,720,15859.04,104951.36,Kolkata Port,Rail,2024,1
+SHP00907,2024-06-01,Import,Coffee,Food & Beverage,United Kingdom,India,2747,21723.24,311584.12,Mundra Port,Sea,2024,6
+SHP00908,2026-09-09,Export,Cotton Towels,Textiles,India,Malaysia,2788,58672.31,128229.42,Kandla Port,Air,2026,9
+SHP00909,2025-11-28,Import,Automobile Parts,Automotive,Saudi Arabia,India,1989,46940.36,278625.89,Kandla Port,Sea,2025,11
+SHP00910,2026-07-03,Import,T-Shirts,Textiles,UAE,India,323,3087.69,51820.47,Mundra Port,Air,2026,7
+SHP00911,2024-05-06,Export,Cotton Towels,Textiles,India,Singapore,3587,6569.94,439789.42,Chennai Port,Road,2024,5
+SHP00912,2026-02-20,Export,T-Shirts,Textiles,India,Malaysia,3417,20437.68,371511.62,Chennai Port,Rail,2026,2
+SHP00913,2026-02-25,Export,Electronics,Electronics,India,Malaysia,879,7579.17,148454.4,Chennai Port,Rail,2026,2
+SHP00914,2026-11-25,Export,Pharmaceuticals,Pharmaceuticals,India,Germany,934,2565.42,100817.05,Mundra Port,Air,2026,11
+SHP00915,2024-09-15,Export,Automobile Parts,Automotive,India,China,3993,72555.41,324004.51,Kolkata Port,Air,2024,9
+SHP00916,2024-03-31,Import,Rice,Agriculture,Singapore,India,4838,53261.7,836170.7,Tuticorin Port,Road,2024,3
+SHP00917,2024-10-25,Import,Leather Bags,Leather Goods,Singapore,India,4992,43450.01,337717.48,Chennai Port,Air,2024,10
+SHP00918,2024-04-27,Import,Spices,Agriculture,South Korea,India,4633,99590.11,357328.85,Kolkata Port,Air,2024,4
+SHP00919,2025-02-16,Import,Automobile Parts,Automotive,Germany,India,3947,68798.51,697759.89,Tuticorin Port,Road,2025,2
+SHP00920,2025-09-05,Export,Automobile Parts,Automotive,India,United Kingdom,908,10411.76,129368.27,Chennai Port,Rail,2025,9
+SHP00921,2025-03-25,Import,Machinery,Industrial Equipment,Germany,India,1936,22786.94,77321.23,Kandla Port,Road,2025,3
+SHP00922,2026-02-08,Import,Electronics,Electronics,United Kingdom,India,105,965.78,1588.04,Chennai Port,Sea,2026,2
+SHP00923,2024-10-18,Export,Leather Bags,Leather Goods,India,Germany,4847,110682.1,320211.45,Chennai Port,Air,2024,10
+SHP00924,2025-02-09,Export,Rice,Agriculture,India,Germany,2196,39587.62,137222.58,Kolkata Port,Air,2025,2
+SHP00925,2025-02-05,Import,Rice,Agriculture,South Korea,India,2194,49988.3,12586.74,Nhava Sheva Port,Rail,2025,2
+SHP00926,2024-08-15,Export,Coffee,Food & Beverage,India,Singapore,3787,23311.71,553238.37,Nhava Sheva Port,Rail,2024,8
+SHP00927,2024-05-13,Import,Rice,Agriculture,United Kingdom,India,1603,7940.77,111118.04,Tuticorin Port,Road,2024,5
+SHP00928,2026-05-29,Import,Cotton Towels,Textiles,France,India,4861,23769.0,473040.27,Nhava Sheva Port,Road,2026,5
+SHP00929,2025-05-21,Import,Machinery,Industrial Equipment,France,India,2344,51208.7,359962.15,Kandla Port,Air,2025,5
+SHP00930,2024-06-15,Export,Machinery,Industrial Equipment,India,Malaysia,581,2528.72,41300.16,Tuticorin Port,Rail,2024,6
+SHP00931,2026-11-28,Export,Rice,Agriculture,India,Australia,3112,41177.35,273939.64,Kandla Port,Rail,2026,11
+SHP00932,2025-07-03,Export,Machinery,Industrial Equipment,India,France,4833,78843.07,187914.43,Kolkata Port,Rail,2025,7
+SHP00933,2025-04-25,Export,Coffee,Food & Beverage,India,Singapore,3531,78529.37,366178.57,Tuticorin Port,Road,2025,4
+SHP00934,2024-06-22,Import,T-Shirts,Textiles,Singapore,India,3691,48229.39,158608.21,Chennai Port,Rail,2024,6
+SHP00935,2026-11-15,Export,Electronics,Electronics,India,Japan,3880,42393.42,261578.45,Kandla Port,Road,2026,11
+SHP00936,2025-07-13,Export,Cotton Towels,Textiles,India,United Kingdom,3668,22000.67,428690.76,Tuticorin Port,Sea,2025,7
+SHP00937,2025-08-26,Import,Tea,Food & Beverage,Germany,India,856,2688.68,56600.57,Kolkata Port,Road,2025,8
+SHP00938,2025-02-06,Export,Tea,Food & Beverage,India,Singapore,2298,11324.39,251672.5,Nhava Sheva Port,Road,2025,2
+SHP00939,2024-01-18,Export,Tea,Food & Beverage,India,South Korea,2889,56686.75,213434.65,Visakhapatnam Port,Sea,2024,1
+SHP00940,2026-08-24,Import,Electronics,Electronics,Germany,India,1908,34608.7,75094.59,Kolkata Port,Rail,2026,8
+SHP00941,2026-08-02,Export,T-Shirts,Textiles,India,Australia,1588,17204.5,269425.64,Visakhapatnam Port,Air,2026,8
+SHP00942,2026-06-17,Export,Spices,Agriculture,India,UAE,3119,11371.77,491328.39,Cochin Port,Sea,2026,6
+SHP00943,2026-10-20,Export,Automobile Parts,Automotive,India,Germany,3483,37469.56,473574.67,Cochin Port,Road,2026,10
+SHP00944,2024-02-17,Import,Rice,Agriculture,United Kingdom,India,2755,39372.07,397403.1,Visakhapatnam Port,Rail,2024,2
+SHP00945,2025-02-22,Export,T-Shirts,Textiles,India,Saudi Arabia,3215,15659.62,68600.47,Kandla Port,Road,2025,2
+SHP00946,2024-07-09,Import,T-Shirts,Textiles,Netherlands,India,4579,21088.01,682786.23,Kandla Port,Sea,2024,7
+SHP00947,2025-01-17,Import,T-Shirts,Textiles,China,India,2375,12602.06,127814.86,Mundra Port,Rail,2025,1
+SHP00948,2024-04-27,Export,Spices,Agriculture,India,UAE,1457,12098.85,238870.22,Visakhapatnam Port,Air,2024,4
+SHP00949,2024-08-14,Import,Spices,Agriculture,China,India,3967,73904.97,282612.0,Kolkata Port,Air,2024,8
+SHP00950,2025-02-25,Export,Electronics,Electronics,India,South Korea,3939,16298.7,411098.72,Cochin Port,Air,2025,2
+SHP00951,2026-10-26,Export,Tea,Food & Beverage,India,Germany,110,2725.68,8947.42,Visakhapatnam Port,Air,2026,10
+SHP00952,2026-12-12,Export,Pharmaceuticals,Pharmaceuticals,India,Japan,3819,44586.24,34207.14,Mundra Port,Road,2026,12
+SHP00953,2026-07-23,Export,Seafood,Food & Beverage,India,South Korea,2486,24609.02,369346.19,Nhava Sheva Port,Rail,2026,7
+SHP00954,2025-05-25,Import,Pharmaceuticals,Pharmaceuticals,Canada,India,3589,41467.8,589056.44,Nhava Sheva Port,Sea,2025,5
+SHP00955,2026-03-16,Import,Coffee,Food & Beverage,South Korea,India,1343,9387.1,152831.8,Cochin Port,Sea,2026,3
+SHP00956,2025-03-20,Export,Electronics,Electronics,India,France,4578,14679.45,309629.86,Mundra Port,Road,2025,3
+SHP00957,2026-04-19,Export,Rice,Agriculture,India,Singapore,1748,22287.7,147296.64,Mundra Port,Rail,2026,4
+SHP00958,2026-02-19,Export,Seafood,Food & Beverage,India,China,1642,16481.61,6422.27,Mundra Port,Air,2026,2
+SHP00959,2025-10-31,Export,Leather Bags,Leather Goods,India,Japan,608,1366.3,72321.61,Kandla Port,Air,2025,10
+SHP00960,2026-08-22,Export,Rice,Agriculture,India,United Kingdom,197,3004.9,6608.98,Mundra Port,Rail,2026,8
+SHP00961,2024-12-10,Import,Machinery,Industrial Equipment,France,India,141,2396.87,4134.45,Tuticorin Port,Air,2024,12
+SHP00962,2025-03-19,Import,Machinery,Industrial Equipment,Saudi Arabia,India,1820,20316.74,19111.04,Mundra Port,Rail,2025,3
+SHP00963,2025-09-23,Export,Cotton Towels,Textiles,India,Malaysia,88,123.81,6087.52,Kolkata Port,Air,2025,9
+SHP00964,2026-02-06,Import,Coffee,Food & Beverage,United States,India,181,1929.05,32234.97,Tuticorin Port,Air,2026,2
+SHP00965,2024-05-09,Import,T-Shirts,Textiles,France,India,1425,25871.57,14013.77,Mundra Port,Road,2024,5
+SHP00966,2025-10-22,Import,Pharmaceuticals,Pharmaceuticals,Germany,India,4487,44859.17,350716.0,Kolkata Port,Air,2025,10
+SHP00967,2024-08-04,Export,Automobile Parts,Automotive,India,United Kingdom,172,1749.77,10026.01,Visakhapatnam Port,Air,2024,8
+SHP00968,2026-07-28,Import,T-Shirts,Textiles,Netherlands,India,2331,38038.74,157758.43,Mundra Port,Air,2026,7
+SHP00969,2026-04-21,Export,Pharmaceuticals,Pharmaceuticals,India,Japan,884,15797.76,126274.31,Nhava Sheva Port,Road,2026,4
+SHP00970,2024-07-13,Export,Machinery,Industrial Equipment,India,Canada,3233,54999.58,566037.84,Nhava Sheva Port,Road,2024,7
+SHP00971,2024-12-25,Export,Machinery,Industrial Equipment,India,Japan,603,5131.9,66522.32,Kandla Port,Rail,2024,12
+SHP00972,2026-11-12,Import,Spices,Agriculture,Malaysia,India,158,943.04,17650.19,Mundra Port,Road,2026,11
+SHP00973,2025-04-29,Export,Coffee,Food & Beverage,India,Malaysia,700,1180.26,48065.64,Cochin Port,Air,2025,4
+SHP00974,2024-11-06,Export,Coffee,Food & Beverage,India,Netherlands,360,2197.44,47197.76,Kandla Port,Road,2024,11
+SHP00975,2024-10-01,Export,Automobile Parts,Automotive,India,Netherlands,374,4906.0,65826.62,Cochin Port,Sea,2024,10
+SHP00976,2025-04-14,Export,Automobile Parts,Automotive,India,Germany,1736,23566.08,283628.56,Kolkata Port,Air,2025,4
+SHP00977,2026-02-20,Export,Rice,Agriculture,India,Japan,99,178.45,8861.72,Kolkata Port,Sea,2026,2
+SHP00978,2024-10-16,Import,Rice,Agriculture,United States,India,1472,21928.74,220737.17,Kolkata Port,Air,2024,10
+SHP00979,2026-11-05,Import,Electronics,Electronics,Canada,India,3876,30714.52,505654.94,Kolkata Port,Rail,2026,11
+SHP00980,2024-12-27,Import,Tea,Food & Beverage,Singapore,India,4772,54005.32,549436.01,Cochin Port,Rail,2024,12
+SHP00981,2024-06-12,Export,Electronics,Electronics,India,China,1424,16908.14,109989.92,Visakhapatnam Port,Air,2024,6
+SHP00982,2026-09-14,Import,Electronics,Electronics,China,India,731,13903.39,121369.97,Nhava Sheva Port,Air,2026,9
+SHP00983,2025-06-10,Export,Leather Bags,Leather Goods,India,Singapore,3765,27198.35,384260.77,Kandla Port,Sea,2025,6
+SHP00984,2025-11-13,Import,Seafood,Food & Beverage,Japan,India,1653,6673.44,59100.36,Chennai Port,Road,2025,11
+SHP00985,2026-10-03,Export,Electronics,Electronics,India,China,3106,30203.14,176390.76,Mundra Port,Rail,2026,10
+SHP00986,2024-03-20,Import,Electronics,Electronics,Malaysia,India,1380,6923.27,109932.23,Cochin Port,Road,2024,3
+SHP00987,2026-11-09,Export,Machinery,Industrial Equipment,India,Canada,3066,53569.44,361362.83,Visakhapatnam Port,Air,2026,11
+SHP00988,2025-05-11,Export,Cotton Towels,Textiles,India,South Korea,3010,47701.36,368435.31,Nhava Sheva Port,Road,2025,5
+SHP00989,2026-07-21,Import,Tea,Food & Beverage,Germany,India,4982,72452.61,597559.17,Nhava Sheva Port,Sea,2026,7
+SHP00990,2024-08-27,Import,Machinery,Industrial Equipment,Canada,India,3198,32178.72,340064.31,Mundra Port,Air,2024,8
+SHP00991,2026-05-16,Import,Electronics,Electronics,Singapore,India,2525,31855.5,244697.33,Visakhapatnam Port,Road,2026,5
+SHP00992,2026-04-22,Import,T-Shirts,Textiles,Netherlands,India,4740,92249.59,300051.1,Nhava Sheva Port,Road,2026,4
+SHP00993,2025-03-05,Export,Seafood,Food & Beverage,India,Singapore,102,2517.18,15026.37,Chennai Port,Sea,2025,3
+SHP00994,2024-05-23,Export,Spices,Agriculture,India,China,2412,44331.23,78083.43,Tuticorin Port,Air,2024,5
+SHP00995,2024-10-02,Import,Leather Bags,Leather Goods,United Kingdom,India,4167,98851.18,342600.82,Kolkata Port,Air,2024,10
+SHP00996,2025-02-15,Import,Seafood,Food & Beverage,United Kingdom,India,1621,10750.35,263582.13,Visakhapatnam Port,Rail,2025,2
+SHP00997,2024-08-11,Import,T-Shirts,Textiles,Singapore,India,752,7194.89,38550.28,Tuticorin Port,Sea,2024,8
+SHP00998,2025-04-25,Export,Leather Bags,Leather Goods,India,Netherlands,875,381.29,43192.08,Chennai Port,Sea,2025,4
+SHP00999,2024-07-17,Import,Spices,Agriculture,France,India,109,1037.3,10308.48,Cochin Port,Rail,2024,7
+SHP01000,2026-08-27,Export,Pharmaceuticals,Pharmaceuticals,India,China,2807,26373.09,450374.98,Tuticorin Port,Air,2026,8
