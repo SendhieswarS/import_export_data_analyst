@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Import-Export Data Analyst Using Hadoop
 
 A comprehensive Big Data project utilizing Python, Hadoop, Spark, Hive, Streamlit, and Power BI.
@@ -94,3 +95,7 @@ The Streamlit app will process the dataset using PySpark and save the analytical
 --------------------------------------------------
 ```
 Use the insights generated in the Streamlit app's "Trade Opportunity Insights" tab to populate the text box!
+=======
+# demo
+#hi i am going to write about the python program
+>>>>>>> b7a55752933f38853653e2bec9ef02e4658df089
